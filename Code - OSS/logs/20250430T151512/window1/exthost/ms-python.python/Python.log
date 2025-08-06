@@ -1,0 +1,159 @@
+2025-04-30 15:15:42.001 [warning] Dir "/home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/.pixi/envs" is not watchable (directory does not exist)
+2025-04-30 15:15:42.001 [error] Unable to check if shell integration is active [Error: Extension 'ms-python.python' CANNOT use API proposal: terminalDataWriteEvent.
+Its package.json#enabledApiProposals-property declares:  but NOT terminalDataWriteEvent.
+ The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.python
+	at N (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:106:19035)
+	at a.onDidWriteTerminalData (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:172:46304)
+	at new v (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:878107)
+	at ge (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1684812)
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688176
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688204
+	at Se (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688271)
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688751
+	at we (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688692)
+	at Pe (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688726)
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1685965
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1687570
+	at Array.reduce (<anonymous>)
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1687542
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1687824
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688204
+	at Se (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688271)
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688751
+	at we (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688692)
+	at Pe (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688726)
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1685965
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1715635
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1715656
+	at e._get (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1714669)
+	at e._getButThrowIfAsync (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1714729)
+	at e.get (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1710438)
+	at e.dynamicValue (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1700171)
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1686348
+	at Ee (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1686604)
+	at Se (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688320)
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688751
+	at we (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688692)
+	at Pe (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688726)
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1685965
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1685899
+	at Array.map (<anonymous>)
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1685870
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1687570
+	at Array.reduce (<anonymous>)
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1687542
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1687824
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688204
+	at Se (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688271)
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688751
+	at we (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688692)
+	at Pe (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1688726)
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1685965
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1715635
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1715656
+	at e._get (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1714669)
+	at e._getButThrowIfAsync (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1714729)
+	at e.get (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1710438)
+	at a.get (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:536740)
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:451577
+	at async t.activateComponents (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:449857)
+	at async /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:2642626
+	at async e (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:2642158)
+	at async pw.n (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:112:13415)
+	at async pw.m (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:112:13378)
+	at async pw.l (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:112:12834)]
+2025-04-30 15:15:42.001 [info] Python interpreter path: ./.venv/bin/python
+2025-04-30 15:15:42.126 [info] > pyenv which python
+2025-04-30 15:15:42.126 [info] cwd: .
+2025-04-30 15:15:42.193 [error] [
+  'Failed to activate a workspace, Class name = v, completed in 199ms, has a falsy return value, Arg 1: <Uri:/home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_king.py>, Arg 2: {"started":1745990141938}, Return Value: undefined',
+  [Error: Extension 'ms-python.python' CANNOT use API proposal: testObserver.
+  Its package.json#enabledApiProposals-property declares:  but NOT testObserver.
+   The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.python
+  	at N (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:106:19035)
+  	at get testResults (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:172:39547)
+  	at C.activate (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:908659)
+  	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:2457
+  	at Array.map (<anonymous>)
+  	at v.activateWorkspace (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:2447)]
+]
+2025-04-30 15:15:42.193 [error] Failure during activation. [Error: Extension 'ms-python.python' CANNOT use API proposal: testObserver.
+Its package.json#enabledApiProposals-property declares:  but NOT testObserver.
+ The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.python
+	at N (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:106:19035)
+	at get testResults (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:172:39547)
+	at C.activate (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:908659)
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:2457
+	at Array.map (<anonymous>)
+	at v.activateWorkspace (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:2447)]
+2025-04-30 15:15:42.193 [error] sendStartupTelemetry() failed. [Error: Extension 'ms-python.python' CANNOT use API proposal: testObserver.
+Its package.json#enabledApiProposals-property declares:  but NOT testObserver.
+ The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.python
+	at N (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:106:19035)
+	at get testResults (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:172:39547)
+	at C.activate (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:908659)
+	at /home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:2457
+	at Array.map (<anonymous>)
+	at v.activateWorkspace (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:2447)]
+2025-04-30 15:15:42.813 [info] Starting Jedi language server for clownfish.
+2025-04-30 15:25:25.820 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_king.py
+2025-04-30 15:25:44.306 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_king.py
+2025-04-30 15:27:42.415 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_king.py
+2025-04-30 15:29:15.842 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/king.py
+2025-04-30 15:29:26.057 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/king.py
+2025-04-30 15:29:37.137 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/king.py
+2025-04-30 15:50:45.016 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/king.py
+2025-04-30 15:51:08.899 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/king.py
+2025-04-30 15:52:52.073 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/king.py
+2025-04-30 15:53:06.174 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/bishop.py
+2025-04-30 15:53:58.111 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/bishop.py
+2025-04-30 15:54:04.663 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/bishop.py
+2025-04-30 15:55:29.027 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/board.py
+2025-04-30 15:55:32.222 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/board.py
+2025-04-30 15:56:56.349 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/bishop.py
+2025-04-30 15:57:15.638 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/bishop.py
+2025-04-30 15:57:24.196 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/bishop.py
+2025-04-30 15:58:50.050 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/bishop.py
+2025-04-30 15:58:59.882 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/bishop.py
+2025-04-30 16:02:59.950 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/bishop.py
+2025-04-30 16:04:18.051 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/bishop.py
+2025-04-30 16:04:55.052 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/bishop.py
+2025-04-30 16:05:04.875 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/bishop.py
+2025-04-30 16:05:50.954 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/bishop.py
+2025-04-30 16:07:21.887 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_bishop.py
+2025-04-30 16:07:29.813 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_bishop.py
+2025-04-30 16:07:37.737 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_king.py
+2025-04-30 16:08:04.352 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_bishop.py
+2025-04-30 16:08:17.126 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_bishop.py
+2025-04-30 16:13:12.000 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/board.py
+2025-04-30 16:13:59.613 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/board.py
+2025-04-30 16:14:05.957 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/board.py
+2025-04-30 16:14:20.560 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/board.py
+2025-04-30 16:14:22.682 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/board.py
+2025-04-30 16:16:41.047 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_bishop.py
+2025-04-30 16:17:07.594 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_bishop.py
+2025-04-30 16:20:00.292 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_bishop.py
+2025-04-30 16:20:01.247 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_bishop.py
+2025-04-30 16:22:49.697 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/bishop.py
+2025-04-30 16:24:04.561 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_bishop.py
+2025-04-30 16:25:59.031 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_bishop.py
+2025-04-30 16:27:51.122 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_bishop.py
+2025-04-30 16:28:09.691 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_bishop.py
+2025-04-30 16:28:40.336 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/board.py
+2025-04-30 16:28:55.488 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_bishop.py
+2025-04-30 16:29:41.984 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_bishop.py
+2025-04-30 16:33:52.230 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/knight.py
+2025-04-30 16:36:22.253 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_board.py
+2025-04-30 16:38:16.563 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_board.py
+2025-04-30 16:52:56.179 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_board.py
+2025-04-30 16:53:12.053 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_board.py
+2025-04-30 16:53:41.034 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_board.py
+2025-04-30 16:53:53.889 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_board.py
+2025-04-30 16:53:54.849 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_board.py
+2025-04-30 16:54:25.214 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_board.py
+2025-04-30 16:55:14.944 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_board.py
+2025-04-30 16:55:25.526 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_board.py
+2025-04-30 16:55:34.939 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_board.py
+2025-04-30 16:55:56.962 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_board.py
+2025-04-30 16:56:07.988 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_board.py
+2025-04-30 16:56:47.268 [info] Discover tests for workspace name: clownfish - uri: /home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/test/test_board.py

@@ -1,0 +1,77 @@
+2025-05-07 15:26:29.579 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "13"
+
+2025-05-07 15:26:34.393 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "29"
+
+2025-05-07 15:27:01.466 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "53"
+
+2025-05-07 15:27:09.382 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "83"
+
+2025-05-07 15:27:09.926 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "84"
+
+2025-05-07 15:27:27.423 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "103"
+
+2025-05-07 15:30:27.315 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "147"
+
+2025-05-07 15:32:48.746 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "194"
+
+2025-05-07 15:33:32.271 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "234"
+
+2025-05-07 15:33:55.000 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 276 textDocument/codeAction CodeActionParams(text_document=TextDocumentIdentifier(uri='file:///home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/piece.py'), range=31:56-31:56, context=CodeActionContext(diagnostics=[], only=None, trigger_kind=<CodeActionTriggerKind.Automatic: 2>), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+                                ~~~~~~~^^^^^^^^
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/jedi_language_server/server.py", line 605, in code_action
+    extract_variable_refactoring = jedi_script.extract_variable(
+        new_name=extract_var, **jedi_lines_extract
+    )
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/jedi/api/helpers.py", line 487, in wrapper
+    return func(self, line, column, *args, **kwargs)
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/jedi/api/__init__.py", line 628, in extract_variable
+    return extract_variable(
+        self._inference_state, self.path, self._module_node,
+        new_name, (line, column), until_pos
+    )
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 19, in extract_variable
+    nodes = _find_nodes(module_node, pos, until_pos)
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 87, in _find_nodes
+    nodes = _remove_unwanted_expression_nodes(parent_node, pos, until_pos)
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 198, in _remove_unwanted_expression_nodes
+    nodes[0:1] = _remove_unwanted_expression_nodes(nodes[0], pos, until_pos)
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 196, in _remove_unwanted_expression_nodes
+    nodes = nodes[start_index:end_index + 1]
+                  ^^^^^^^^^^^
+UnboundLocalError: cannot access local variable 'start_index' where it is not associated with a value
+
+2025-05-07 15:33:55.005 [info] [Error - 15:33:55] Request textDocument/codeAction failed.
+2025-05-07 15:33:55.005 [info]   Message: UnboundLocalError: cannot access local variable 'start_index' where it is not associated with a value
+  Code: -32603 
+[object Object]
+2025-05-07 15:43:42.791 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "343"
+
+2025-05-07 15:43:45.339 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "353"
+
+2025-05-07 15:43:48.349 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "359"
+
+2025-05-07 15:43:48.751 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "361"
+
+2025-05-07 15:44:23.724 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "442"
+
+2025-05-07 15:44:52.771 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "487"
+
+2025-05-07 15:46:26.374 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "590"
+
+2025-05-07 15:46:26.473 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "591"
+
+2025-05-07 15:47:21.390 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "611"
+
+2025-05-07 15:47:30.795 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "625"
+
+2025-05-07 15:55:39.031 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "691"
+
+2025-05-07 15:55:39.381 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "693"
+

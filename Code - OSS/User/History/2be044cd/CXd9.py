@@ -1,0 +1,17 @@
+from .piece import Piece
+
+class Rook(Piece):
+    def __init__(self, colour, square):
+        super().__init__(colour, square)
+
+    def legal_moves(self):
+        """
+        Return a list of valid destination squares for this Rook.
+        
+        Returns:
+            (list): a list of valid destination squares.
+        """
+        valid = []
+        # convert 'e4' → file=4, rank=3 (0-indexed)
+        # square that our rook is on
+        

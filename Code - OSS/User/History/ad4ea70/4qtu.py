@@ -1,0 +1,33 @@
+"""
+Write a Python program that can “make change.” Your program should 
+take two numbers as input, one that is a monetary amount charged and 
+the other that is a monetary amount given. It should then return the
+number of each kind of bill and coin to give back as change for the
+difference between the amount given and the amount charged. The 
+values assigned to the bills and coins can be based on the monetary
+system of any current or former government. Try to design your 
+program so that it returns as few bills and coins as possible.
+"""
+""" Possible bills and coins:
+5c
+10c
+20c
+50c
+$1
+$2
+$5
+$10
+$20
+$50
+$100
+"""
+
+
+def change_machine(charged, given):
+    """The Australian Dollar of 2024 will be used"""
+    if given > charged:
+        raise Exception("not enough money given")
+    if given == charged:
+        return 0
+    difference = given - charged
+    

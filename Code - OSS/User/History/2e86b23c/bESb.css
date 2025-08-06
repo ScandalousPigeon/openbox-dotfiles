@@ -1,0 +1,21 @@
+.container {
+    background: dodgerblue;
+    display: flex; /* Enables Flexbox */
+    justify-content: center; /* Centers items horizontally */
+    align-items: center; /* Centers items vertically */
+    border: 4px solid midnightblue;
+    width: 400px;
+    height: 300px;
+}
+
+.box {
+    background: palevioletred;
+    font-weight: bold;
+    text-align: center; /* Centers text horizontally */
+    display: flex; /* Use Flexbox for inner content */
+    justify-content: center; /* Centers text horizontally within the box */
+    align-items: center; /* Centers text vertically within the box */
+    border: 6px solid maroon;
+    width: 80px;
+    height: 80px;
+}

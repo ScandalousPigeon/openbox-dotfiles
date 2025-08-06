@@ -1,0 +1,127 @@
+from drawing import *
+from window import Window
+import tkinter as tk
+import random
+
+class Maze:
+    """Maze object, Maze where the magic happens.
+
+    Class will draw a Maze when created.
+
+    Attributes:
+        x (int): horizontal distance of the start of the Maze from the edge of the window.
+        y (int): vertical distance of the start of the Maze from the edge of the window.
+        num_rows (int): number of rows in the Maze.
+        num_cols (int): number of columns in the Maze.
+        cell_size_x (int): how wide each cell in the Maze should be, in pixels.
+        cell_size_y (int): how tall each cell in the Maze should be, in pixels.
+        win (Window): the Window on which the Maze should be formed.
+    """
+    def __init__(
+            self,
+            x,
+            y,
+            num_rows,
+            num_cols,
+            cell_size_x,
+            cell_size_y,
+            win,
+        ):
+        self._x = x
+        self._y = y
+        self._num_rows = num_rows
+        self._num_cols = num_cols
+        self._cell_size_x = cell_size_x
+        self._cell_size_y = cell_size_y
+        self._win = win
+        self._seed = 0 # for debugging
+        self._create_cells()
+        self._break_entrance_and_exit()
+        self._break_walls_r(0, 0)
+    
+    def _create_cells(self):
+        """Method responsible for the drawing of the Maze.
+        
+        Checks if the inputed dimensions are valid and then draws the Maze.
+
+        Raises:
+            Exception if the inputed dimensions do not fit the self._win object.
+        """
+        if self._win._width < self._num_rows * self._cell_size_x + self._x * 2 or \
+           self._win._height < self._num_cols * self._cell_size_y + self._y * 2: 
+            raise Exception("The Window is too small for the specified dimensions.")
+        self._cells = [[Cell(0, 0, 0, 0, self._win) for row in range(self._num_rows)] for column in range(self._num_cols)]
+        # Cell(0, 0, 0, 0, self._win) are placeholder cells that will be mutated with self._draw_cell().
+        for i in range(len(self._cells)):
+            for j in range(len(self._cells[i])):
+                self._draw_cell(i, j)
+
+    def _draw_cell(self, i, j):
+        """Helper method for self._create_cells().
+        
+        Calculates the coordinates for the given cell in the Maze and then draws it.
+
+        Args:
+            i (int): which column in the Maze the cell is located.
+            j (int): which row in the Maze the cell is located.
+        """
+        x1 = self._x + i * self._cell_size_x
+        y1 = self._y + j * self._cell_size_y
+        x2 = x1 + self._cell_size_x
+        y2 = y1 + self._cell_size_y
+        self._cells[i][j].x1 = x1
+        self._cells[i][j].y1 = y1
+        self._cells[i][j].x2 = x2
+        self._cells[i][j].y2 = y2
+        self._cells[i][j].draw()
+        self._animate()
+
+    def _animate(self):
+        """Helper method for self._create_cells().
+
+        Redraws the Window using Window.redraw(), and then introduces a 50ms delay.
+        """
+        self._win.redraw()
+        self._win._root.after(20)
+    
+    def _break_entrance_and_exit(self):
+        """Method that creates an entrance and exit in the Maze.
+        
+        'Breaks' the top wall of the top left block, and
+        'breaks' the bottom wall of the bottom right block.
+        """
+        self._cells[0][0].has_top_wall = False
+        self._draw_cell(0, 0)
+        self._cells[self._num_cols - 1][self._num_rows - 1].has_bottom_wall = False
+        self._draw_cell(self._num_cols - 1, self._num_rows - 1)
+
+    def _break_walls_r(self, i, j):
+        """Method to create a path through the maze, by breaking walls.
+        
+        Args:
+            i (int): the current column.
+            j (int): the current row.
+        """
+        self._cells[i][j].visited = True
+        while True:
+            possible_directions = []
+            if i < len(self._cells) - 1:
+                if not self._cells[i + 1][j].visited:
+                    possible_directions.append(self._cells[i + 1][j])
+            if 0 < i:
+                if not self._cells[i - 1][j].visited:
+                    possible_directions.append(self._cells[i - 1][j])
+            if j < len(self._cells) - 1:
+                if not self._cells[i][j + 1].visited:
+                    possible_directions.append(self._cells[i][j + 1])
+            if 0 < j:
+                if not self._cells[i][j - 1].visited:
+                    possible_directions.append(self._cells[i][j - 1])
+            if not possible_directions:
+                self._cells[i][j].draw()
+                return
+            direction = random.randint(0, len(possible_directions) - 1)
+            chosen = possible_directions[direction]
+            # four cases to consider. x1y1 = x2y1 or x1y2
+            # and x2y2 = x2y1 or x1y2. we use this to find which border is touching.
+            

@@ -1,0 +1,20 @@
+import unittest
+from grid import Grid
+from window import Window
+
+class Tests(unittest.TestCase):
+    def setUp(self):
+        self.window = Window(1000, 1000)
+    def test_grid_create_cells(self):
+        m1 = Grid(0, 0, 10, 12, 10, 10, self.window)
+        self.assertEqual(
+            len(m1._cells),
+            num_cols,
+        )
+        self.assertEqual(
+            len(m1._cells[0]),
+            num_rows,
+        )
+
+if __name__ == "__main__":
+    unittest.main()

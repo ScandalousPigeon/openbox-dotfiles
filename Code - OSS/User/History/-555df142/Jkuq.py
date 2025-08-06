@@ -1,0 +1,40 @@
+from .piece import Piece
+
+class Pawn(Piece):
+    def __init__(self, colour, square):
+        super().__init__(colour, square)
+        self._has_moved = False # en passant
+
+    def legal_moves(self, board):
+        """
+        Given a position, return a list of valid destination squares for this Pawn.
+
+        Parameters:
+            position (Board): a Board instance representing the current position.
+        
+        Returns:
+            (list): a list of valid destination squares.
+        """
+        valid = []
+        # convert 'e4' → file=4, rank=3 (0-indexed)
+        # square that our bishop is on
+        file0 = ord(self.square[0]) - ord('a')
+        rank0 = int(self.square[1]) - 1
+
+        if rank0 == "1" and self.colour == "black":
+            valid.extend(self.square[0] + f"={piece}" for piece in "BNQR")
+            # add logic for taking and promoting
+
+        if self.colour == "white":
+            f1, r1 = file0, rank0 + 1
+            if not self._has_moved:
+                f2, r2 = file0, rank0 + 2
+                
+        if self.colour == "black":
+            f1, r1 = file0, rank0 - 1
+            if not self._has_moved:
+                f2, r2 = file0, rank0 - 2
+
+        sq1 = f"{chr(f1 + ord('a'))}{r1 + 1}"
+        if not self._has_moved:
+            sq2 = f"{chr(f2 + ord('a'))}{r2 + 1}"

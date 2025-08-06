@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Sorts Mill Goudy", serif;
+  background-color: #b62319;
+}
+
+img {
+  display: block;
+  object-fit: contain;
+}
+
+.header {
+  background-color: #b62319;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  gap: 800px;
+}
+
+.links {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  font-size: 28px;
+}
+
+.welcome {
+  height: 600px;
+  display: flex;
+  padding: 20px;
+  margin-top: 100px;
+  margin-left: 300px;
+  margin-right: 300px;
+  background-color: #b62319;
+}
+
+#lefthalf {
+  display: flex;
+  flex-direction: column;
+  max-width: 50%;
+}
+
+#righthalf {
+  max-width: 100%;
+  height: auto;
+}
+
+#righthalf img {
+  height: auto;
+  width: 100%;
+}
+
+h1 {
+  font-size: 50px;
+}
+
+.information {
+  height: 900px;
+  background-color: #ffc62f;
+}

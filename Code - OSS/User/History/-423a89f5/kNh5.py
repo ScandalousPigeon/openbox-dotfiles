@@ -1,0 +1,17 @@
+import pytest
+from src.chess.board import Board
+from src.chess.pieces.bishop import Bishop
+
+@pytest.fixture
+def empty_board():
+    return Board()
+
+def test_bishop_initialisation():
+    b = Bishop("black", "f1")
+    assert b.colour == "black"
+    assert b.square == "f1"
+
+def test_legal_moves(empty_board):
+    b = Bishop("white", "f4")
+    legal = b.legal_moves(empty_board)
+    assert legal == sorted(["Be3", "Bd2", "Bc1", "Bg5", "Bh6", "Be5", "Bd6", "Bc7", "Bb8", "Bg3", "Bh2"])

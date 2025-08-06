@@ -1,0 +1,13 @@
+.gaming {
+    background-color: blueviolet;
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+.gaming.third {
+    font-size: 24px;
+}
+
+#unique {
+    color: #2441bf;
+    font-size: 36px;
+}

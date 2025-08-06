@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# VSCode settings
+.vscode/
+
+# Environment variables
+.env
+
+# Notes
+notes.md

@@ -1,0 +1,22 @@
+2025-05-07 16:26:28.143 [info] Started local extension host with pid 6706.
+2025-05-07 16:26:28.620 [error] Error scanning extensions at /$HOME/.vscode-oss/extensions/undefined_publisher.wallbash-0.0.1: Unable to resolve nonexistent file '/$HOME/.vscode-oss/extensions/undefined_publisher.wallbash-0.0.1'
+2025-05-07 16:26:28.621 [error] Extension 'ms-python.debugpy CANNOT USE these API proposals 'portsAttributes, debugVisualization, contribViewsWelcome'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-05-07 16:26:28.621 [error] Extension 'ms-python.python CANNOT USE these API proposals 'contribEditorContentMenu, quickPickSortByLabel, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, codeActionAI, notebookReplDocument, notebookVariableProvider'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-05-07 16:26:28.671 [error] [ms-python.python]: editor/content is a proposed menu identifier. It requires 'package.json#enabledApiProposals: ["contribEditorContentMenu"]' and is only available when running out of dev or with the following command line switch: --enable-proposed-api ms-python.python
+2025-05-07 16:26:30.295 [error] An unknown error occurred. Please consult the log for more details.
+2025-05-07 16:26:30.554 [error] Error while getting the latest version for the extension adeycoder.adey-coder-dark. Cannot read properties of undefined (reading 'replace')
+2025-05-07 16:26:30.555 [error] Error while getting the latest version for the extension ms-python.debugpy. Cannot read properties of undefined (reading 'replace')
+2025-05-07 16:26:30.555 [error] Error while getting the latest version for the extension ms-python.python. Cannot read properties of undefined (reading 'replace')
+2025-05-07 16:26:30.556 [error] Error while getting the latest version for the extension ms-vscode.live-server. Cannot read properties of undefined (reading 'replace')
+2025-05-07 16:26:30.772 [info] [perf] Render performance baseline is 30ms
+2025-05-07 16:27:08.454 [error] File seems to be binary and cannot be opened as text: Error: File seems to be binary and cannot be opened as text
+    at cut.M (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3207:9506)
+    at async cut.readStream (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3207:9133)
+    at async jme.Eb (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1797:12151)
+    at async jme.resolve (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1797:10626)
+    at async out.W (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3207:5991)
+    at async aUe.r (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1797:21104)
+    at async Hbt.acquire (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:27:3125)
+    at async lUe.createModelReference (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1797:22660)
+    at async Promise.all (index 0)
+    at async Vwt.c (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1258:20952)

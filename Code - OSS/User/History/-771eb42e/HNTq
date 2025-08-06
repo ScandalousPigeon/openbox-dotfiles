@@ -1,0 +1,18 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Your branch is up to date with 'origin/main'.
+#
+# Changes to be committed:
+#	modified:   .gitignore
+#	deleted:    public/index.html
+#	deleted:    public/styles.css
+#	new file:   src/directory_manipulation.py
+#	modified:   src/main.py
+#	new file:   static/images/rivendell.png
+#	new file:   static/index.css
+#
+
+Added public/ to .gitignore, main.py modified to include new function, contents of static moved to public with its help

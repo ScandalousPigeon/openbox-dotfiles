@@ -1,0 +1,7 @@
+2024/09/16-11:15:37.707 1cea7 Reusing MANIFEST /home/suspiciouspigeon/.config/discord/WebStorage/1/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2024/09/16-11:15:37.707 1cea7 Recovering log #3
+2024/09/16-11:15:37.708 1cea7 Reusing old log /home/suspiciouspigeon/.config/discord/WebStorage/1/IndexedDB/indexeddb.leveldb/000003.log 
+2024/09/16-12:19:56.192 1cea5 Level-0 table #5: started
+2024/09/16-12:19:56.198 1cea5 Level-0 table #5: 56074 bytes OK
+2024/09/16-12:19:56.200 1cea5 Delete type=0 #3
+2024/09/16-12:19:56.201 1cea5 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

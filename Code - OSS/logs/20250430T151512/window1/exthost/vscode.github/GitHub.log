@@ -1,0 +1,4 @@
+2025-04-30 15:15:13.856 [info] Log level: Info
+2025-04-30 15:15:42.480 [info] Log level: Info
+2025-04-30 15:15:42.636 [warning] [GitHubBranchProtectionProvider][updateRepositoryBranchProtection] Failed to update repository branch protection: No GitHub authentication session available.
+2025-04-30 15:19:46.693 [warning] [GitHubSourceControlHistoryItemDetailsProvider][_loadAssignableUsers] Failed to load assignable user(s) for ScandalousPigeon/clownfish: Error: No GitHub authentication session available.

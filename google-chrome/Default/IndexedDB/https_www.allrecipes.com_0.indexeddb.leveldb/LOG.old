@@ -1,0 +1,6 @@
+2024/12/03-13:52:57.112 828 Creating DB /home/suspiciouspigeon/.config/google-chrome/Default/IndexedDB/https_www.allrecipes.com_0.indexeddb.leveldb since it was missing.
+2024/12/03-13:52:57.114 828 Reusing MANIFEST /home/suspiciouspigeon/.config/google-chrome/Default/IndexedDB/https_www.allrecipes.com_0.indexeddb.leveldb/MANIFEST-000001
+2024/12/03-13:53:11.463 829 Level-0 table #5: started
+2024/12/03-13:53:11.465 829 Level-0 table #5: 7619 bytes OK
+2024/12/03-13:53:11.467 829 Delete type=0 #3
+2024/12/03-13:53:11.467 829 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

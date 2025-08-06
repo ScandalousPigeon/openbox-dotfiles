@@ -1,0 +1,23 @@
+from htmlnode import TextNode
+from directory_manipulation import *
+
+def main():
+
+    destination_path = "/home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/static-site-generator/static"
+    source_path = "/home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/static-site-generator/public"
+    copy_and_move_contents(source_path, destination_path)
+
+    template_path = "/home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/static-site-generator/template.html"
+    from_path = "/home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/static-site-generator/content/index.md"
+    from_path_majesty = "/home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/static-site-generator/content/majesty"
+    dest_path = "/home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/static-site-generator/public/index.html"
+
+
+    generate_page(from_path, template_path, dest_path)
+    generate_page(from_path_majesty, template_path, dest_path)
+
+
+if __name__ == "__main__":
+    main()
+
+

@@ -1,0 +1,6 @@
+2025/02/20-19:34:57.014 898 Creating DB /home/suspiciouspigeon/.config/google-chrome/Default/IndexedDB/https_www.quora.com_0.indexeddb.leveldb since it was missing.
+2025/02/20-19:34:57.019 898 Reusing MANIFEST /home/suspiciouspigeon/.config/google-chrome/Default/IndexedDB/https_www.quora.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/02/20-19:35:22.357 899 Level-0 table #5: started
+2025/02/20-19:35:22.358 899 Level-0 table #5: 3494 bytes OK
+2025/02/20-19:35:22.360 899 Delete type=0 #3
+2025/02/20-19:35:22.360 899 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

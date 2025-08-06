@@ -1,0 +1,23 @@
+from textnode import *
+from leafnode import LeafNode
+
+import unittest
+
+class TestHTMLNodes(unittest.TestCase):
+    """
+    Unit tests for the node_to_html_node function.
+    """
+    def setUp(self):
+        """Sets up node objects for testing"""
+        text_type_text = TextNode(text="What, you egg?", text_type="text")
+        text_type_bold = TextNode(text=)
+        text_type_italic = TextNode(text='"The vastness of the internet devours us." - Gerd von Rundstedt, 1942', text_type="italics")
+        text_type_code = TextNode()
+        text_type_link = TextNode()
+        test_type_image = TextNode()
+    
+
+    
+
+if __name__ == "__main__":
+    unittest.main()

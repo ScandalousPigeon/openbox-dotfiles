@@ -1,0 +1,31 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Your branch is up to date with 'origin/main'.
+#
+# Changes to be committed:
+#	deleted:    main.py
+#	new file:   src/__pycache__/main.cpython-313.pyc
+#	modified:   src/chess/__init__.py
+#	new file:   src/chess/__pycache__/__init__.cpython-313.pyc
+#	new file:   src/chess/__pycache__/board.cpython-313.pyc
+#	modified:   src/chess/board.py
+#	new file:   src/chess/pieces/__pycache__/bishop.cpython-313.pyc
+#	new file:   src/chess/pieces/__pycache__/king.cpython-313.pyc
+#	new file:   src/chess/pieces/__pycache__/knight.cpython-313.pyc
+#	new file:   src/chess/pieces/__pycache__/pawn.cpython-313.pyc
+#	new file:   src/chess/pieces/__pycache__/piece.cpython-313.pyc
+#	new file:   src/chess/pieces/__pycache__/queen.cpython-313.pyc
+#	new file:   src/chess/pieces/__pycache__/rook.cpython-313.pyc
+#	modified:   src/chess/pieces/bishop.py
+#	modified:   src/chess/pieces/king.py
+#	modified:   src/chess/pieces/knight.py
+#	modified:   src/chess/pieces/pawn.py
+#	modified:   src/chess/pieces/queen.py
+#	modified:   src/chess/pieces/rook.py
+#	new file:   src/main.py
+#
+
+Cleaned up file structure, fixed bugged imports

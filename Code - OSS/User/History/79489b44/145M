@@ -1,0 +1,19 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Your branch is up to date with 'origin/main'.
+#
+# Changes to be committed:
+#	new file:   .gitignore
+#	new file:   main.py
+#
+
+created new file .gitignore
+    ignored books directory
+
+made changes to main.py
+    added word_count function
+    added character_occurrences function
+    added simple print() tests for each

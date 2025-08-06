@@ -1,0 +1,472 @@
+[2024-Oct-18 21:11:34.793 +10:00][21208:21208][info ] Logging initialized
+[2024-Oct-18 21:11:34.793 +10:00][21208:21208][info ] Initializing krisp SDK...
+[2024-Oct-18 21:11:34.793 +10:00][21208:21208][info ] DoKrispInitialize
+[2024-Oct-18 21:11:35.142 +10:00][21208:21208][info ] LoadDynamicKrisp
+[2024-Oct-18 21:11:35.142 +10:00][21208:21208][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Oct-18 21:11:35.142 +10:00][21208:21208][info ] Initializing Krisp SDK in PID 21208, addr 0x7ef7695907a0
+[2024-Oct-18 21:11:35.310 +10:00][21208:21208][info ] Initialized Krisp SDK successfully
+[2024-Oct-18 21:11:35.310 +10:00][21208:21208][info ] Krisp SDK initialized
+[2024-Oct-19 18:35:03.827 +10:00][231642:231642][info ] Logging initialized
+[2024-Oct-19 18:35:03.827 +10:00][231642:231642][info ] Initializing krisp SDK...
+[2024-Oct-19 18:35:03.827 +10:00][231642:231642][info ] DoKrispInitialize
+[2024-Oct-19 18:35:04.209 +10:00][231642:231642][info ] LoadDynamicKrisp
+[2024-Oct-19 18:35:04.209 +10:00][231642:231642][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Oct-19 18:35:04.209 +10:00][231642:231642][info ] Initializing Krisp SDK in PID 231642, addr 0x736fe8d907a0
+[2024-Oct-19 18:35:04.384 +10:00][231642:231642][info ] Initialized Krisp SDK successfully
+[2024-Oct-19 18:35:04.384 +10:00][231642:231642][info ] Krisp SDK initialized
+[2024-Oct-19 19:18:12.658 +10:00][269392:269392][info ] Logging initialized
+[2024-Oct-19 19:18:12.658 +10:00][269392:269392][info ] Initializing krisp SDK...
+[2024-Oct-19 19:18:12.658 +10:00][269392:269392][info ] DoKrispInitialize
+[2024-Oct-19 19:18:12.977 +10:00][269392:269392][info ] LoadDynamicKrisp
+[2024-Oct-19 19:18:12.977 +10:00][269392:269392][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Oct-19 19:18:12.977 +10:00][269392:269392][info ] Initializing Krisp SDK in PID 269392, addr 0x7833a87907a0
+[2024-Oct-19 19:18:13.141 +10:00][269392:269392][info ] Initialized Krisp SDK successfully
+[2024-Oct-19 19:18:13.141 +10:00][269392:269392][info ] Krisp SDK initialized
+[2024-Oct-19 23:03:01.171 +10:00][ 3072: 3072][info ] Logging initialized
+[2024-Oct-19 23:03:01.171 +10:00][ 3072: 3072][info ] Initializing krisp SDK...
+[2024-Oct-19 23:03:01.171 +10:00][ 3072: 3072][info ] DoKrispInitialize
+[2024-Oct-19 23:03:01.507 +10:00][ 3072: 3072][info ] LoadDynamicKrisp
+[2024-Oct-19 23:03:01.507 +10:00][ 3072: 3072][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Oct-19 23:03:01.507 +10:00][ 3072: 3072][info ] Initializing Krisp SDK in PID 3072, addr 0x78124c1907a0
+[2024-Oct-19 23:03:01.679 +10:00][ 3072: 3072][info ] Initialized Krisp SDK successfully
+[2024-Oct-19 23:03:01.679 +10:00][ 3072: 3072][info ] Krisp SDK initialized
+[2024-Oct-20 20:55:33.542 +10:00][ 1668: 1668][info ] Logging initialized
+[2024-Oct-20 20:55:33.542 +10:00][ 1668: 1668][info ] Initializing krisp SDK...
+[2024-Oct-20 20:55:33.542 +10:00][ 1668: 1668][info ] DoKrispInitialize
+[2024-Oct-20 20:55:33.894 +10:00][ 1668: 1668][info ] LoadDynamicKrisp
+[2024-Oct-20 20:55:33.894 +10:00][ 1668: 1668][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Oct-20 20:55:33.894 +10:00][ 1668: 1668][info ] Initializing Krisp SDK in PID 1668, addr 0x71a400f907a0
+[2024-Oct-20 20:55:34.074 +10:00][ 1668: 1668][info ] Initialized Krisp SDK successfully
+[2024-Oct-20 20:55:34.075 +10:00][ 1668: 1668][info ] Krisp SDK initialized
+[2024-Oct-27 17:56:43.485 +10:00][185547:185547][info ] Logging initialized
+[2024-Oct-27 17:56:43.485 +10:00][185547:185547][info ] Initializing krisp SDK...
+[2024-Oct-27 17:56:43.485 +10:00][185547:185547][info ] DoKrispInitialize
+[2024-Oct-27 17:56:43.826 +10:00][185547:185547][info ] LoadDynamicKrisp
+[2024-Oct-27 17:56:43.826 +10:00][185547:185547][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Oct-27 17:56:43.826 +10:00][185547:185547][info ] Initializing Krisp SDK in PID 185547, addr 0x7c80399907a0
+[2024-Oct-27 17:56:43.990 +10:00][185547:185547][info ] Initialized Krisp SDK successfully
+[2024-Oct-27 17:56:43.990 +10:00][185547:185547][info ] Krisp SDK initialized
+[2024-Oct-28 21:44:27.994 +10:00][10897:10897][info ] Logging initialized
+[2024-Oct-28 21:44:27.994 +10:00][10897:10897][info ] Initializing krisp SDK...
+[2024-Oct-28 21:44:27.994 +10:00][10897:10897][info ] DoKrispInitialize
+[2024-Oct-28 21:44:28.334 +10:00][10897:10897][info ] LoadDynamicKrisp
+[2024-Oct-28 21:44:28.334 +10:00][10897:10897][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Oct-28 21:44:28.334 +10:00][10897:10897][info ] Initializing Krisp SDK in PID 10897, addr 0x7906197907a0
+[2024-Oct-28 21:44:28.505 +10:00][10897:10897][info ] Initialized Krisp SDK successfully
+[2024-Oct-28 21:44:28.505 +10:00][10897:10897][info ] Krisp SDK initialized
+[2024-Oct-29 18:11:21.484 +10:00][246669:246669][info ] Logging initialized
+[2024-Oct-29 18:11:21.484 +10:00][246669:246669][info ] Initializing krisp SDK...
+[2024-Oct-29 18:11:21.484 +10:00][246669:246669][info ] DoKrispInitialize
+[2024-Oct-29 18:11:21.829 +10:00][246669:246669][info ] LoadDynamicKrisp
+[2024-Oct-29 18:11:21.829 +10:00][246669:246669][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Oct-29 18:11:21.829 +10:00][246669:246669][info ] Initializing Krisp SDK in PID 246669, addr 0x75c9203907a0
+[2024-Oct-29 18:11:22.003 +10:00][246669:246669][info ] Initialized Krisp SDK successfully
+[2024-Oct-29 18:11:22.003 +10:00][246669:246669][info ] Krisp SDK initialized
+[2024-Oct-30 19:00:55.349 +10:00][305763:305763][info ] Logging initialized
+[2024-Oct-30 19:00:55.349 +10:00][305763:305763][info ] Initializing krisp SDK...
+[2024-Oct-30 19:00:55.349 +10:00][305763:305763][info ] DoKrispInitialize
+[2024-Oct-30 19:00:55.786 +10:00][305763:305763][info ] LoadDynamicKrisp
+[2024-Oct-30 19:00:55.786 +10:00][305763:305763][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Oct-30 19:00:55.786 +10:00][305763:305763][info ] Initializing Krisp SDK in PID 305763, addr 0x7d06b45907a0
+[2024-Oct-30 19:00:55.986 +10:00][305763:305763][info ] Initialized Krisp SDK successfully
+[2024-Oct-30 19:00:55.986 +10:00][305763:305763][info ] Krisp SDK initialized
+[2024-Oct-31 17:38:06.261 +10:00][406640:406640][info ] Logging initialized
+[2024-Oct-31 17:38:06.261 +10:00][406640:406640][info ] Initializing krisp SDK...
+[2024-Oct-31 17:38:06.261 +10:00][406640:406640][info ] DoKrispInitialize
+[2024-Oct-31 17:38:06.600 +10:00][406640:406640][info ] LoadDynamicKrisp
+[2024-Oct-31 17:38:06.600 +10:00][406640:406640][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Oct-31 17:38:06.600 +10:00][406640:406640][info ] Initializing Krisp SDK in PID 406640, addr 0x7354577907a0
+[2024-Oct-31 17:38:06.775 +10:00][406640:406640][info ] Initialized Krisp SDK successfully
+[2024-Oct-31 17:38:06.775 +10:00][406640:406640][info ] Krisp SDK initialized
+[2024-Nov-02 16:12:44.353 +10:00][ 3645: 3645][info ] Logging initialized
+[2024-Nov-02 16:12:44.353 +10:00][ 3645: 3645][info ] Initializing krisp SDK...
+[2024-Nov-02 16:12:44.353 +10:00][ 3645: 3645][info ] DoKrispInitialize
+[2024-Nov-02 16:12:44.720 +10:00][ 3645: 3645][info ] LoadDynamicKrisp
+[2024-Nov-02 16:12:44.720 +10:00][ 3645: 3645][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Nov-02 16:12:44.720 +10:00][ 3645: 3645][info ] Initializing Krisp SDK in PID 3645, addr 0x72c055f907a0
+[2024-Nov-02 16:12:44.895 +10:00][ 3645: 3645][info ] Initialized Krisp SDK successfully
+[2024-Nov-02 16:12:44.895 +10:00][ 3645: 3645][info ] Krisp SDK initialized
+[2024-Nov-04 19:26:32.749 +10:00][436469:436469][info ] Logging initialized
+[2024-Nov-04 19:26:32.749 +10:00][436469:436469][info ] Initializing krisp SDK...
+[2024-Nov-04 19:26:32.749 +10:00][436469:436469][info ] DoKrispInitialize
+[2024-Nov-04 19:26:33.096 +10:00][436469:436469][info ] LoadDynamicKrisp
+[2024-Nov-04 19:26:33.096 +10:00][436469:436469][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Nov-04 19:26:33.096 +10:00][436469:436469][info ] Initializing Krisp SDK in PID 436469, addr 0x78d429f907a0
+[2024-Nov-04 19:26:33.269 +10:00][436469:436469][info ] Initialized Krisp SDK successfully
+[2024-Nov-04 19:26:33.269 +10:00][436469:436469][info ] Krisp SDK initialized
+[2024-Nov-05 14:28:23.937 +10:00][ 3257: 3257][info ] Logging initialized
+[2024-Nov-05 14:28:23.937 +10:00][ 3257: 3257][info ] Initializing krisp SDK...
+[2024-Nov-05 14:28:23.937 +10:00][ 3257: 3257][info ] DoKrispInitialize
+[2024-Nov-05 14:28:24.269 +10:00][ 3257: 3257][info ] LoadDynamicKrisp
+[2024-Nov-05 14:28:24.269 +10:00][ 3257: 3257][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Nov-05 14:28:24.269 +10:00][ 3257: 3257][info ] Initializing Krisp SDK in PID 3257, addr 0x74dcc4b906f0
+[2024-Nov-05 14:28:24.441 +10:00][ 3257: 3257][info ] Initialized Krisp SDK successfully
+[2024-Nov-05 14:28:24.441 +10:00][ 3257: 3257][info ] Krisp SDK initialized
+[2024-Nov-05 17:46:02.603 +10:00][131633:131633][info ] Logging initialized
+[2024-Nov-05 17:46:02.603 +10:00][131633:131633][info ] Initializing krisp SDK...
+[2024-Nov-05 17:46:02.603 +10:00][131633:131633][info ] DoKrispInitialize
+[2024-Nov-05 17:46:02.918 +10:00][131633:131633][info ] LoadDynamicKrisp
+[2024-Nov-05 17:46:02.918 +10:00][131633:131633][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Nov-05 17:46:02.918 +10:00][131633:131633][info ] Initializing Krisp SDK in PID 131633, addr 0x7fab8ff906f0
+[2024-Nov-05 17:46:03.082 +10:00][131633:131633][info ] Initialized Krisp SDK successfully
+[2024-Nov-05 17:46:03.082 +10:00][131633:131633][info ] Krisp SDK initialized
+[2024-Nov-06 14:59:34.018 +10:00][22633:22633][info ] Logging initialized
+[2024-Nov-06 14:59:34.018 +10:00][22633:22633][info ] Initializing krisp SDK...
+[2024-Nov-06 14:59:34.018 +10:00][22633:22633][info ] DoKrispInitialize
+[2024-Nov-06 14:59:34.350 +10:00][22633:22633][info ] LoadDynamicKrisp
+[2024-Nov-06 14:59:34.350 +10:00][22633:22633][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Nov-06 14:59:34.350 +10:00][22633:22633][info ] Initializing Krisp SDK in PID 22633, addr 0x759347b906f0
+[2024-Nov-06 14:59:34.537 +10:00][22633:22633][info ] Initialized Krisp SDK successfully
+[2024-Nov-06 14:59:34.537 +10:00][22633:22633][info ] Krisp SDK initialized
+[2024-Nov-07 00:53:53.933 +10:00][109779:109779][info ] Logging initialized
+[2024-Nov-07 00:53:53.933 +10:00][109779:109779][info ] Initializing krisp SDK...
+[2024-Nov-07 00:53:53.933 +10:00][109779:109779][info ] DoKrispInitialize
+[2024-Nov-07 00:53:54.269 +10:00][109779:109779][info ] LoadDynamicKrisp
+[2024-Nov-07 00:53:54.269 +10:00][109779:109779][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Nov-07 00:53:54.269 +10:00][109779:109779][info ] Initializing Krisp SDK in PID 109779, addr 0x7027bd9906f0
+[2024-Nov-07 00:53:54.446 +10:00][109779:109779][info ] Initialized Krisp SDK successfully
+[2024-Nov-07 00:53:54.446 +10:00][109779:109779][info ] Krisp SDK initialized
+[2024-Nov-07 19:51:47.317 +10:00][520644:520644][info ] Logging initialized
+[2024-Nov-07 19:51:47.317 +10:00][520644:520644][info ] Initializing krisp SDK...
+[2024-Nov-07 19:51:47.317 +10:00][520644:520644][info ] DoKrispInitialize
+[2024-Nov-07 19:51:47.660 +10:00][520644:520644][info ] LoadDynamicKrisp
+[2024-Nov-07 19:51:47.660 +10:00][520644:520644][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Nov-07 19:51:47.660 +10:00][520644:520644][info ] Initializing Krisp SDK in PID 520644, addr 0x758bdf7906f0
+[2024-Nov-07 19:51:47.836 +10:00][520644:520644][info ] Initialized Krisp SDK successfully
+[2024-Nov-07 19:51:47.836 +10:00][520644:520644][info ] Krisp SDK initialized
+[2024-Nov-18 13:14:28.376 +10:00][ 5106: 5106][info ] Logging initialized
+[2024-Nov-18 13:14:28.376 +10:00][ 5106: 5106][info ] Initializing krisp SDK...
+[2024-Nov-18 13:14:28.376 +10:00][ 5106: 5106][info ] DoKrispInitialize
+[2024-Nov-18 13:14:28.722 +10:00][ 5106: 5106][info ] LoadDynamicKrisp
+[2024-Nov-18 13:14:28.722 +10:00][ 5106: 5106][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Nov-18 13:14:28.722 +10:00][ 5106: 5106][info ] Initializing Krisp SDK in PID 5106, addr 0x7a8732b906f0
+[2024-Nov-18 13:14:28.887 +10:00][ 5106: 5106][info ] Initialized Krisp SDK successfully
+[2024-Nov-18 13:14:28.887 +10:00][ 5106: 5106][info ] Krisp SDK initialized
+[2024-Dec-03 10:11:18.097 +10:00][60132:60132][info ] Logging initialized
+[2024-Dec-03 10:11:18.097 +10:00][60132:60132][info ] Initializing krisp SDK...
+[2024-Dec-03 10:11:18.097 +10:00][60132:60132][info ] DoKrispInitialize
+[2024-Dec-03 10:11:18.420 +10:00][60132:60132][info ] LoadDynamicKrisp
+[2024-Dec-03 10:11:18.420 +10:00][60132:60132][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-03 10:11:18.420 +10:00][60132:60132][info ] Initializing Krisp SDK in PID 60132, addr 0x775ba5f906f0
+[2024-Dec-03 10:11:18.593 +10:00][60132:60132][info ] Initialized Krisp SDK successfully
+[2024-Dec-03 10:11:18.593 +10:00][60132:60132][info ] Krisp SDK initialized
+[2024-Dec-03 18:57:03.914 +10:00][77179:77179][info ] Logging initialized
+[2024-Dec-03 18:57:03.914 +10:00][77179:77179][info ] Initializing krisp SDK...
+[2024-Dec-03 18:57:03.914 +10:00][77179:77179][info ] DoKrispInitialize
+[2024-Dec-03 18:57:04.235 +10:00][77179:77179][info ] LoadDynamicKrisp
+[2024-Dec-03 18:57:04.235 +10:00][77179:77179][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-03 18:57:04.235 +10:00][77179:77179][info ] Initializing Krisp SDK in PID 77179, addr 0x7c33d59906f0
+[2024-Dec-03 18:57:04.408 +10:00][77179:77179][info ] Initialized Krisp SDK successfully
+[2024-Dec-03 18:57:04.408 +10:00][77179:77179][info ] Krisp SDK initialized
+[2024-Dec-04 13:48:44.464 +10:00][11480:11480][info ] Logging initialized
+[2024-Dec-04 13:48:44.464 +10:00][11480:11480][info ] Initializing krisp SDK...
+[2024-Dec-04 13:48:44.464 +10:00][11480:11480][info ] DoKrispInitialize
+[2024-Dec-04 13:48:44.817 +10:00][11480:11480][info ] LoadDynamicKrisp
+[2024-Dec-04 13:48:44.817 +10:00][11480:11480][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-04 13:48:44.817 +10:00][11480:11480][info ] Initializing Krisp SDK in PID 11480, addr 0x736b909906f0
+[2024-Dec-04 13:48:44.991 +10:00][11480:11480][info ] Initialized Krisp SDK successfully
+[2024-Dec-04 13:48:44.991 +10:00][11480:11480][info ] Krisp SDK initialized
+[2024-Dec-05 14:03:52.572 +10:00][23436:23436][info ] Logging initialized
+[2024-Dec-05 14:03:52.572 +10:00][23436:23436][info ] Initializing krisp SDK...
+[2024-Dec-05 14:03:52.572 +10:00][23436:23436][info ] DoKrispInitialize
+[2024-Dec-05 14:03:52.904 +10:00][23436:23436][info ] LoadDynamicKrisp
+[2024-Dec-05 14:03:52.904 +10:00][23436:23436][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-05 14:03:52.904 +10:00][23436:23436][info ] Initializing Krisp SDK in PID 23436, addr 0x74a7aa5906f0
+[2024-Dec-05 14:03:53.088 +10:00][23436:23436][info ] Initialized Krisp SDK successfully
+[2024-Dec-05 14:03:53.088 +10:00][23436:23436][info ] Krisp SDK initialized
+[2024-Dec-05 15:27:52.252 +10:00][98619:98619][info ] Logging initialized
+[2024-Dec-05 15:27:52.252 +10:00][98619:98619][info ] Initializing krisp SDK...
+[2024-Dec-05 15:27:52.252 +10:00][98619:98619][info ] DoKrispInitialize
+[2024-Dec-05 15:27:52.563 +10:00][98619:98619][info ] LoadDynamicKrisp
+[2024-Dec-05 15:27:52.563 +10:00][98619:98619][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-05 15:27:52.563 +10:00][98619:98619][info ] Initializing Krisp SDK in PID 98619, addr 0x7046aa5906f0
+[2024-Dec-05 15:27:52.729 +10:00][98619:98619][info ] Initialized Krisp SDK successfully
+[2024-Dec-05 15:27:52.729 +10:00][98619:98619][info ] Krisp SDK initialized
+[2024-Dec-09 10:57:05.950 +10:00][22933:22933][info ] Logging initialized
+[2024-Dec-09 10:57:05.950 +10:00][22933:22933][info ] Initializing krisp SDK...
+[2024-Dec-09 10:57:05.950 +10:00][22933:22933][info ] DoKrispInitialize
+[2024-Dec-09 10:57:06.300 +10:00][22933:22933][info ] LoadDynamicKrisp
+[2024-Dec-09 10:57:06.300 +10:00][22933:22933][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-09 10:57:06.300 +10:00][22933:22933][info ] Initializing Krisp SDK in PID 22933, addr 0x7769a4f906f0
+[2024-Dec-09 10:57:06.472 +10:00][22933:22933][info ] Initialized Krisp SDK successfully
+[2024-Dec-09 10:57:06.472 +10:00][22933:22933][info ] Krisp SDK initialized
+[2024-Dec-12 12:51:32.232 +10:00][ 4568: 4568][info ] Logging initialized
+[2024-Dec-12 12:51:32.232 +10:00][ 4568: 4568][info ] Initializing krisp SDK...
+[2024-Dec-12 12:51:32.232 +10:00][ 4568: 4568][info ] DoKrispInitialize
+[2024-Dec-12 12:51:32.549 +10:00][ 4568: 4568][info ] LoadDynamicKrisp
+[2024-Dec-12 12:51:32.549 +10:00][ 4568: 4568][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-12 12:51:32.549 +10:00][ 4568: 4568][info ] Initializing Krisp SDK in PID 4568, addr 0x70a5a09906f0
+[2024-Dec-12 12:51:32.712 +10:00][ 4568: 4568][info ] Initialized Krisp SDK successfully
+[2024-Dec-12 12:51:32.712 +10:00][ 4568: 4568][info ] Krisp SDK initialized
+[2024-Dec-13 10:08:05.349 +10:00][ 1821: 1821][info ] Logging initialized
+[2024-Dec-13 10:08:05.349 +10:00][ 1821: 1821][info ] Initializing krisp SDK...
+[2024-Dec-13 10:08:05.349 +10:00][ 1821: 1821][info ] DoKrispInitialize
+[2024-Dec-13 10:08:05.679 +10:00][ 1821: 1821][info ] LoadDynamicKrisp
+[2024-Dec-13 10:08:05.679 +10:00][ 1821: 1821][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-13 10:08:05.679 +10:00][ 1821: 1821][info ] Initializing Krisp SDK in PID 1821, addr 0x7588eaf906f0
+[2024-Dec-13 10:08:05.870 +10:00][ 1821: 1821][info ] Initialized Krisp SDK successfully
+[2024-Dec-13 10:08:05.870 +10:00][ 1821: 1821][info ] Krisp SDK initialized
+[2024-Dec-13 15:07:40.962 +10:00][34389:34389][info ] Logging initialized
+[2024-Dec-13 15:07:40.962 +10:00][34389:34389][info ] Initializing krisp SDK...
+[2024-Dec-13 15:07:40.962 +10:00][34389:34389][info ] DoKrispInitialize
+[2024-Dec-13 15:07:41.293 +10:00][34389:34389][info ] LoadDynamicKrisp
+[2024-Dec-13 15:07:41.293 +10:00][34389:34389][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-13 15:07:41.293 +10:00][34389:34389][info ] Initializing Krisp SDK in PID 34389, addr 0x715b9a5906f0
+[2024-Dec-13 15:07:41.465 +10:00][34389:34389][info ] Initialized Krisp SDK successfully
+[2024-Dec-13 15:07:41.465 +10:00][34389:34389][info ] Krisp SDK initialized
+[2024-Dec-13 22:03:44.922 +10:00][ 2270: 2270][info ] Logging initialized
+[2024-Dec-13 22:03:44.922 +10:00][ 2270: 2270][info ] Initializing krisp SDK...
+[2024-Dec-13 22:03:44.922 +10:00][ 2270: 2270][info ] DoKrispInitialize
+[2024-Dec-13 22:03:45.252 +10:00][ 2270: 2270][info ] LoadDynamicKrisp
+[2024-Dec-13 22:03:45.252 +10:00][ 2270: 2270][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-13 22:03:45.252 +10:00][ 2270: 2270][info ] Initializing Krisp SDK in PID 2270, addr 0x782cba7906f0
+[2024-Dec-13 22:03:45.425 +10:00][ 2270: 2270][info ] Initialized Krisp SDK successfully
+[2024-Dec-13 22:03:45.425 +10:00][ 2270: 2270][info ] Krisp SDK initialized
+[2024-Dec-13 22:40:51.294 +10:00][ 2270: 2330][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2024-Dec-13 22:40:51.294 +10:00][ 2270: 2330][info ] Setting Krisp model: full_NC
+[2024-Dec-13 22:40:51.305 +10:00][ 2270: 2330][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2024-Dec-13 22:41:06.194 +10:00][ 2270: 2311][info ] KrispVADReset
+[2024-Dec-14 11:35:58.781 +10:00][21454:21454][info ] Logging initialized
+[2024-Dec-14 11:35:58.781 +10:00][21454:21454][info ] Initializing krisp SDK...
+[2024-Dec-14 11:35:58.781 +10:00][21454:21454][info ] DoKrispInitialize
+[2024-Dec-14 11:35:59.103 +10:00][21454:21454][info ] LoadDynamicKrisp
+[2024-Dec-14 11:35:59.104 +10:00][21454:21454][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-14 11:35:59.104 +10:00][21454:21454][info ] Initializing Krisp SDK in PID 21454, addr 0x702f9db906f0
+[2024-Dec-14 11:35:59.275 +10:00][21454:21454][info ] Initialized Krisp SDK successfully
+[2024-Dec-14 11:35:59.275 +10:00][21454:21454][info ] Krisp SDK initialized
+[2024-Dec-14 20:51:24.559 +10:00][ 5832: 5832][info ] Logging initialized
+[2024-Dec-14 20:51:24.559 +10:00][ 5832: 5832][info ] Initializing krisp SDK...
+[2024-Dec-14 20:51:24.559 +10:00][ 5832: 5832][info ] DoKrispInitialize
+[2024-Dec-14 20:51:24.872 +10:00][ 5832: 5832][info ] LoadDynamicKrisp
+[2024-Dec-14 20:51:24.872 +10:00][ 5832: 5832][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-14 20:51:24.872 +10:00][ 5832: 5832][info ] Initializing Krisp SDK in PID 5832, addr 0x7775b01906f0
+[2024-Dec-14 20:51:25.043 +10:00][ 5832: 5832][info ] Initialized Krisp SDK successfully
+[2024-Dec-14 20:51:25.043 +10:00][ 5832: 5832][info ] Krisp SDK initialized
+[2024-Dec-14 21:30:20.122 +10:00][40955:40955][info ] Logging initialized
+[2024-Dec-14 21:30:20.122 +10:00][40955:40955][info ] Initializing krisp SDK...
+[2024-Dec-14 21:30:20.122 +10:00][40955:40955][info ] DoKrispInitialize
+[2024-Dec-14 21:30:20.502 +10:00][40955:40955][info ] LoadDynamicKrisp
+[2024-Dec-14 21:30:20.502 +10:00][40955:40955][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-14 21:30:20.502 +10:00][40955:40955][info ] Initializing Krisp SDK in PID 40955, addr 0x71bf3a9906f0
+[2024-Dec-14 21:30:20.691 +10:00][40955:40955][info ] Initialized Krisp SDK successfully
+[2024-Dec-14 21:30:20.691 +10:00][40955:40955][info ] Krisp SDK initialized
+[2024-Dec-15 09:37:05.539 +10:00][38453:38453][info ] Logging initialized
+[2024-Dec-15 09:37:05.539 +10:00][38453:38453][info ] Initializing krisp SDK...
+[2024-Dec-15 09:37:05.539 +10:00][38453:38453][info ] DoKrispInitialize
+[2024-Dec-15 09:37:05.889 +10:00][38453:38453][info ] LoadDynamicKrisp
+[2024-Dec-15 09:37:05.889 +10:00][38453:38453][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-15 09:37:05.889 +10:00][38453:38453][info ] Initializing Krisp SDK in PID 38453, addr 0x7fbadf9906f0
+[2024-Dec-15 09:37:06.061 +10:00][38453:38453][info ] Initialized Krisp SDK successfully
+[2024-Dec-15 09:37:06.061 +10:00][38453:38453][info ] Krisp SDK initialized
+[2024-Dec-15 15:24:32.943 +10:00][75824:75824][info ] Logging initialized
+[2024-Dec-15 15:24:32.943 +10:00][75824:75824][info ] Initializing krisp SDK...
+[2024-Dec-15 15:24:32.943 +10:00][75824:75824][info ] DoKrispInitialize
+[2024-Dec-15 15:24:33.275 +10:00][75824:75824][info ] LoadDynamicKrisp
+[2024-Dec-15 15:24:33.275 +10:00][75824:75824][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-15 15:24:33.275 +10:00][75824:75824][info ] Initializing Krisp SDK in PID 75824, addr 0x7df8069906f0
+[2024-Dec-15 15:24:33.450 +10:00][75824:75824][info ] Initialized Krisp SDK successfully
+[2024-Dec-15 15:24:33.450 +10:00][75824:75824][info ] Krisp SDK initialized
+[2024-Dec-16 14:37:58.799 +10:00][19186:19186][info ] Logging initialized
+[2024-Dec-16 14:37:58.799 +10:00][19186:19186][info ] Initializing krisp SDK...
+[2024-Dec-16 14:37:58.799 +10:00][19186:19186][info ] DoKrispInitialize
+[2024-Dec-16 14:37:59.128 +10:00][19186:19186][info ] LoadDynamicKrisp
+[2024-Dec-16 14:37:59.128 +10:00][19186:19186][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-16 14:37:59.128 +10:00][19186:19186][info ] Initializing Krisp SDK in PID 19186, addr 0x7538fe7906f0
+[2024-Dec-16 14:37:59.300 +10:00][19186:19186][info ] Initialized Krisp SDK successfully
+[2024-Dec-16 14:37:59.300 +10:00][19186:19186][info ] Krisp SDK initialized
+[2024-Dec-17 15:12:55.958 +10:00][ 4129: 4129][info ] Logging initialized
+[2024-Dec-17 15:12:55.958 +10:00][ 4129: 4129][info ] Initializing krisp SDK...
+[2024-Dec-17 15:12:55.958 +10:00][ 4129: 4129][info ] DoKrispInitialize
+[2024-Dec-17 15:12:56.279 +10:00][ 4129: 4129][info ] LoadDynamicKrisp
+[2024-Dec-17 15:12:56.279 +10:00][ 4129: 4129][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-17 15:12:56.279 +10:00][ 4129: 4129][info ] Initializing Krisp SDK in PID 4129, addr 0x7b2b3bd906f0
+[2024-Dec-17 15:12:56.450 +10:00][ 4129: 4129][info ] Initialized Krisp SDK successfully
+[2024-Dec-17 15:12:56.450 +10:00][ 4129: 4129][info ] Krisp SDK initialized
+[2024-Dec-22 20:43:21.357 +10:00][131369:131369][info ] Logging initialized
+[2024-Dec-22 20:43:21.357 +10:00][131369:131369][info ] Initializing krisp SDK...
+[2024-Dec-22 20:43:21.357 +10:00][131369:131369][info ] DoKrispInitialize
+[2024-Dec-22 20:43:21.673 +10:00][131369:131369][info ] LoadDynamicKrisp
+[2024-Dec-22 20:43:21.673 +10:00][131369:131369][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-22 20:43:21.673 +10:00][131369:131369][info ] Initializing Krisp SDK in PID 131369, addr 0x7b7e81b906f0
+[2024-Dec-22 20:43:21.839 +10:00][131369:131369][info ] Initialized Krisp SDK successfully
+[2024-Dec-22 20:43:21.839 +10:00][131369:131369][info ] Krisp SDK initialized
+[2024-Dec-22 21:37:28.101 +10:00][49461:49461][info ] Logging initialized
+[2024-Dec-22 21:37:28.101 +10:00][49461:49461][info ] Initializing krisp SDK...
+[2024-Dec-22 21:37:28.101 +10:00][49461:49461][info ] DoKrispInitialize
+[2024-Dec-22 21:37:28.451 +10:00][49461:49461][info ] LoadDynamicKrisp
+[2024-Dec-22 21:37:28.451 +10:00][49461:49461][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-22 21:37:28.451 +10:00][49461:49461][info ] Initializing Krisp SDK in PID 49461, addr 0x76fee97906f0
+[2024-Dec-22 21:37:28.648 +10:00][49461:49461][info ] Initialized Krisp SDK successfully
+[2024-Dec-22 21:37:28.648 +10:00][49461:49461][info ] Krisp SDK initialized
+[2024-Dec-24 15:46:00.805 +10:00][ 5236: 5236][info ] Logging initialized
+[2024-Dec-24 15:46:00.805 +10:00][ 5236: 5236][info ] Initializing krisp SDK...
+[2024-Dec-24 15:46:00.805 +10:00][ 5236: 5236][info ] DoKrispInitialize
+[2024-Dec-24 15:46:01.147 +10:00][ 5236: 5236][info ] LoadDynamicKrisp
+[2024-Dec-24 15:46:01.147 +10:00][ 5236: 5236][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-24 15:46:01.147 +10:00][ 5236: 5236][info ] Initializing Krisp SDK in PID 5236, addr 0x73c9039906f0
+[2024-Dec-24 15:46:01.319 +10:00][ 5236: 5236][info ] Initialized Krisp SDK successfully
+[2024-Dec-24 15:46:01.319 +10:00][ 5236: 5236][info ] Krisp SDK initialized
+[2024-Dec-25 22:16:22.777 +10:00][137518:137518][info ] Logging initialized
+[2024-Dec-25 22:16:22.777 +10:00][137518:137518][info ] Initializing krisp SDK...
+[2024-Dec-25 22:16:22.778 +10:00][137518:137518][info ] DoKrispInitialize
+[2024-Dec-25 22:16:23.102 +10:00][137518:137518][info ] LoadDynamicKrisp
+[2024-Dec-25 22:16:23.102 +10:00][137518:137518][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-25 22:16:23.102 +10:00][137518:137518][info ] Initializing Krisp SDK in PID 137518, addr 0x7e58fa9906f0
+[2024-Dec-25 22:16:23.276 +10:00][137518:137518][info ] Initialized Krisp SDK successfully
+[2024-Dec-25 22:16:23.276 +10:00][137518:137518][info ] Krisp SDK initialized
+[2024-Dec-26 10:47:02.965 +10:00][12754:12754][info ] Logging initialized
+[2024-Dec-26 10:47:02.965 +10:00][12754:12754][info ] Initializing krisp SDK...
+[2024-Dec-26 10:47:02.965 +10:00][12754:12754][info ] DoKrispInitialize
+[2024-Dec-26 10:47:03.311 +10:00][12754:12754][info ] LoadDynamicKrisp
+[2024-Dec-26 10:47:03.311 +10:00][12754:12754][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-26 10:47:03.311 +10:00][12754:12754][info ] Initializing Krisp SDK in PID 12754, addr 0x724dfb3906f0
+[2024-Dec-26 10:47:03.485 +10:00][12754:12754][info ] Initialized Krisp SDK successfully
+[2024-Dec-26 10:47:03.485 +10:00][12754:12754][info ] Krisp SDK initialized
+[2024-Dec-26 15:54:48.771 +10:00][63980:63980][info ] Logging initialized
+[2024-Dec-26 15:54:48.772 +10:00][63980:63980][info ] Initializing krisp SDK...
+[2024-Dec-26 15:54:48.772 +10:00][63980:63980][info ] DoKrispInitialize
+[2024-Dec-26 15:54:49.076 +10:00][63980:63980][info ] LoadDynamicKrisp
+[2024-Dec-26 15:54:49.076 +10:00][63980:63980][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-26 15:54:49.076 +10:00][63980:63980][info ] Initializing Krisp SDK in PID 63980, addr 0x7e0f7bb906f0
+[2024-Dec-26 15:54:49.241 +10:00][63980:63980][info ] Initialized Krisp SDK successfully
+[2024-Dec-26 15:54:49.241 +10:00][63980:63980][info ] Krisp SDK initialized
+[2024-Dec-26 16:57:25.320 +10:00][39688:39688][info ] Logging initialized
+[2024-Dec-26 16:57:25.320 +10:00][39688:39688][info ] Initializing krisp SDK...
+[2024-Dec-26 16:57:25.320 +10:00][39688:39688][info ] DoKrispInitialize
+[2024-Dec-26 16:57:25.649 +10:00][39688:39688][info ] LoadDynamicKrisp
+[2024-Dec-26 16:57:25.649 +10:00][39688:39688][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-26 16:57:25.649 +10:00][39688:39688][info ] Initializing Krisp SDK in PID 39688, addr 0x71e4e2f906f0
+[2024-Dec-26 16:57:25.830 +10:00][39688:39688][info ] Initialized Krisp SDK successfully
+[2024-Dec-26 16:57:25.830 +10:00][39688:39688][info ] Krisp SDK initialized
+[2024-Dec-27 11:41:00.173 +10:00][25820:25820][info ] Logging initialized
+[2024-Dec-27 11:41:00.173 +10:00][25820:25820][info ] Initializing krisp SDK...
+[2024-Dec-27 11:41:00.173 +10:00][25820:25820][info ] DoKrispInitialize
+[2024-Dec-27 11:41:00.492 +10:00][25820:25820][info ] LoadDynamicKrisp
+[2024-Dec-27 11:41:00.492 +10:00][25820:25820][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-27 11:41:00.492 +10:00][25820:25820][info ] Initializing Krisp SDK in PID 25820, addr 0x71e35d5906f0
+[2024-Dec-27 11:41:00.664 +10:00][25820:25820][info ] Initialized Krisp SDK successfully
+[2024-Dec-27 11:41:00.664 +10:00][25820:25820][info ] Krisp SDK initialized
+[2024-Dec-28 10:17:26.036 +10:00][10375:10375][info ] Logging initialized
+[2024-Dec-28 10:17:26.036 +10:00][10375:10375][info ] Initializing krisp SDK...
+[2024-Dec-28 10:17:26.036 +10:00][10375:10375][info ] DoKrispInitialize
+[2024-Dec-28 10:17:26.363 +10:00][10375:10375][info ] LoadDynamicKrisp
+[2024-Dec-28 10:17:26.363 +10:00][10375:10375][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-28 10:17:26.363 +10:00][10375:10375][info ] Initializing Krisp SDK in PID 10375, addr 0x7bfbb6d906f0
+[2024-Dec-28 10:17:26.535 +10:00][10375:10375][info ] Initialized Krisp SDK successfully
+[2024-Dec-28 10:17:26.535 +10:00][10375:10375][info ] Krisp SDK initialized
+[2024-Dec-28 13:20:07.552 +10:00][ 3059: 3059][info ] Logging initialized
+[2024-Dec-28 13:20:07.552 +10:00][ 3059: 3059][info ] Initializing krisp SDK...
+[2024-Dec-28 13:20:07.552 +10:00][ 3059: 3059][info ] DoKrispInitialize
+[2024-Dec-28 13:20:07.896 +10:00][ 3059: 3059][info ] LoadDynamicKrisp
+[2024-Dec-28 13:20:07.896 +10:00][ 3059: 3059][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-28 13:20:07.896 +10:00][ 3059: 3059][info ] Initializing Krisp SDK in PID 3059, addr 0x76d0ca1906f0
+[2024-Dec-28 13:20:08.069 +10:00][ 3059: 3059][info ] Initialized Krisp SDK successfully
+[2024-Dec-28 13:20:08.069 +10:00][ 3059: 3059][info ] Krisp SDK initialized
+[2024-Dec-28 20:58:23.753 +10:00][98799:98799][info ] Logging initialized
+[2024-Dec-28 20:58:23.753 +10:00][98799:98799][info ] Initializing krisp SDK...
+[2024-Dec-28 20:58:23.753 +10:00][98799:98799][info ] DoKrispInitialize
+[2024-Dec-28 20:58:24.086 +10:00][98799:98799][info ] LoadDynamicKrisp
+[2024-Dec-28 20:58:24.086 +10:00][98799:98799][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-28 20:58:24.086 +10:00][98799:98799][info ] Initializing Krisp SDK in PID 98799, addr 0x77c0603906f0
+[2024-Dec-28 20:58:24.260 +10:00][98799:98799][info ] Initialized Krisp SDK successfully
+[2024-Dec-28 20:58:24.260 +10:00][98799:98799][info ] Krisp SDK initialized
+[2024-Dec-30 13:33:14.333 +10:00][46065:46065][info ] Logging initialized
+[2024-Dec-30 13:33:14.333 +10:00][46065:46065][info ] Initializing krisp SDK...
+[2024-Dec-30 13:33:14.333 +10:00][46065:46065][info ] DoKrispInitialize
+[2024-Dec-30 13:33:14.649 +10:00][46065:46065][info ] LoadDynamicKrisp
+[2024-Dec-30 13:33:14.649 +10:00][46065:46065][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-30 13:33:14.649 +10:00][46065:46065][info ] Initializing Krisp SDK in PID 46065, addr 0x7a8030b906f0
+[2024-Dec-30 13:33:14.822 +10:00][46065:46065][info ] Initialized Krisp SDK successfully
+[2024-Dec-30 13:33:14.822 +10:00][46065:46065][info ] Krisp SDK initialized
+[2024-Dec-30 21:05:26.811 +10:00][43904:43904][info ] Logging initialized
+[2024-Dec-30 21:05:26.811 +10:00][43904:43904][info ] Initializing krisp SDK...
+[2024-Dec-30 21:05:26.811 +10:00][43904:43904][info ] DoKrispInitialize
+[2024-Dec-30 21:05:27.133 +10:00][43904:43904][info ] LoadDynamicKrisp
+[2024-Dec-30 21:05:27.133 +10:00][43904:43904][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-30 21:05:27.133 +10:00][43904:43904][info ] Initializing Krisp SDK in PID 43904, addr 0x73c9491906f0
+[2024-Dec-30 21:05:27.306 +10:00][43904:43904][info ] Initialized Krisp SDK successfully
+[2024-Dec-30 21:05:27.306 +10:00][43904:43904][info ] Krisp SDK initialized
+[2024-Dec-30 22:20:17.171 +10:00][11211:11211][info ] Logging initialized
+[2024-Dec-30 22:20:17.171 +10:00][11211:11211][info ] Initializing krisp SDK...
+[2024-Dec-30 22:20:17.171 +10:00][11211:11211][info ] DoKrispInitialize
+[2024-Dec-30 22:20:17.497 +10:00][11211:11211][info ] LoadDynamicKrisp
+[2024-Dec-30 22:20:17.497 +10:00][11211:11211][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-30 22:20:17.497 +10:00][11211:11211][info ] Initializing Krisp SDK in PID 11211, addr 0x7d82ae9906f0
+[2024-Dec-30 22:20:17.672 +10:00][11211:11211][info ] Initialized Krisp SDK successfully
+[2024-Dec-30 22:20:17.672 +10:00][11211:11211][info ] Krisp SDK initialized
+[2024-Dec-31 15:53:00.189 +10:00][ 2598: 2598][info ] Logging initialized
+[2024-Dec-31 15:53:00.189 +10:00][ 2598: 2598][info ] Initializing krisp SDK...
+[2024-Dec-31 15:53:00.189 +10:00][ 2598: 2598][info ] DoKrispInitialize
+[2024-Dec-31 15:53:00.507 +10:00][ 2598: 2598][info ] LoadDynamicKrisp
+[2024-Dec-31 15:53:00.507 +10:00][ 2598: 2598][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-31 15:53:00.507 +10:00][ 2598: 2598][info ] Initializing Krisp SDK in PID 2598, addr 0x733e2a1906f0
+[2024-Dec-31 15:53:00.693 +10:00][ 2598: 2598][info ] Initialized Krisp SDK successfully
+[2024-Dec-31 15:53:00.693 +10:00][ 2598: 2598][info ] Krisp SDK initialized
+[2024-Dec-31 17:35:31.939 +10:00][ 2689: 2689][info ] Logging initialized
+[2024-Dec-31 17:35:31.939 +10:00][ 2689: 2689][info ] Initializing krisp SDK...
+[2024-Dec-31 17:35:31.939 +10:00][ 2689: 2689][info ] DoKrispInitialize
+[2024-Dec-31 17:35:32.274 +10:00][ 2689: 2689][info ] LoadDynamicKrisp
+[2024-Dec-31 17:35:32.274 +10:00][ 2689: 2689][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-31 17:35:32.274 +10:00][ 2689: 2689][info ] Initializing Krisp SDK in PID 2689, addr 0x7142245906f0
+[2024-Dec-31 17:35:32.451 +10:00][ 2689: 2689][info ] Initialized Krisp SDK successfully
+[2024-Dec-31 17:35:32.451 +10:00][ 2689: 2689][info ] Krisp SDK initialized
+[2024-Dec-31 20:13:20.962 +10:00][ 4948: 4948][info ] Logging initialized
+[2024-Dec-31 20:13:20.962 +10:00][ 4948: 4948][info ] Initializing krisp SDK...
+[2024-Dec-31 20:13:20.962 +10:00][ 4948: 4948][info ] DoKrispInitialize
+[2024-Dec-31 20:13:21.290 +10:00][ 4948: 4948][info ] LoadDynamicKrisp
+[2024-Dec-31 20:13:21.290 +10:00][ 4948: 4948][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2024-Dec-31 20:13:21.290 +10:00][ 4948: 4948][info ] Initializing Krisp SDK in PID 4948, addr 0x7e36e93906f0
+[2024-Dec-31 20:13:21.464 +10:00][ 4948: 4948][info ] Initialized Krisp SDK successfully
+[2024-Dec-31 20:13:21.464 +10:00][ 4948: 4948][info ] Krisp SDK initialized
+[2024-Dec-31 20:13:45.000 +10:00][ 4948: 4999][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2024-Dec-31 20:13:45.000 +10:00][ 4948: 4999][info ] Setting Krisp model: full_NC
+[2024-Dec-31 20:13:45.015 +10:00][ 4948: 4999][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2024-Dec-31 20:13:58.438 +10:00][ 4948: 4999][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2024-Dec-31 20:14:05.605 +10:00][ 4948: 4989][info ] KrispVADReset
+[2024-Dec-31 20:14:05.606 +10:00][ 4948: 4999][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2024-Dec-31 20:14:12.430 +10:00][ 4948: 4989][info ] KrispVADReset
+[2024-Dec-31 20:14:12.433 +10:00][ 4948: 4999][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2024-Dec-31 20:14:12.444 +10:00][ 4948: 4989][info ] KrispVADReset
+[2024-Dec-31 20:44:02.557 +10:00][ 4948: 4989][info ] KrispVADReset
+[2024-Dec-31 20:44:05.267 +10:00][ 4948: 4999][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2024-Dec-31 21:05:25.185 +10:00][ 4948: 4989][info ] KrispVADReset
+[2025-Jan-01 16:58:38.792 +10:00][313219:313219][info ] Logging initialized
+[2025-Jan-01 16:58:38.792 +10:00][313219:313219][info ] Initializing krisp SDK...
+[2025-Jan-01 16:58:38.792 +10:00][313219:313219][info ] DoKrispInitialize
+[2025-Jan-01 16:58:39.176 +10:00][313219:313219][info ] LoadDynamicKrisp
+[2025-Jan-01 16:58:39.177 +10:00][313219:313219][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Jan-01 16:58:39.177 +10:00][313219:313219][info ] Initializing Krisp SDK in PID 313219, addr 0x7f9a85f906f0
+[2025-Jan-01 16:58:39.349 +10:00][313219:313219][info ] Initialized Krisp SDK successfully
+[2025-Jan-01 16:58:39.349 +10:00][313219:313219][info ] Krisp SDK initialized
+[2025-Jan-01 21:28:39.342 +10:00][29893:29893][info ] Logging initialized
+[2025-Jan-01 21:28:39.342 +10:00][29893:29893][info ] Initializing krisp SDK...
+[2025-Jan-01 21:28:39.342 +10:00][29893:29893][info ] DoKrispInitialize
+[2025-Jan-01 21:28:39.674 +10:00][29893:29893][info ] LoadDynamicKrisp
+[2025-Jan-01 21:28:39.674 +10:00][29893:29893][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Jan-01 21:28:39.674 +10:00][29893:29893][info ] Initializing Krisp SDK in PID 29893, addr 0x7cda22f906f0
+[2025-Jan-01 21:28:39.870 +10:00][29893:29893][info ] Initialized Krisp SDK successfully
+[2025-Jan-01 21:28:39.870 +10:00][29893:29893][info ] Krisp SDK initialized
+[2025-Jan-03 22:27:17.042 +10:00][ 3139: 3139][info ] Logging initialized
+[2025-Jan-03 22:27:17.042 +10:00][ 3139: 3139][info ] Initializing krisp SDK...
+[2025-Jan-03 22:27:17.042 +10:00][ 3139: 3139][info ] DoKrispInitialize
+[2025-Jan-03 22:27:17.378 +10:00][ 3139: 3139][info ] LoadDynamicKrisp
+[2025-Jan-03 22:27:17.378 +10:00][ 3139: 3139][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Jan-03 22:27:17.378 +10:00][ 3139: 3139][info ] Initializing Krisp SDK in PID 3139, addr 0x702a72b906f0
+[2025-Jan-03 22:27:17.554 +10:00][ 3139: 3139][info ] Initialized Krisp SDK successfully
+[2025-Jan-03 22:27:17.554 +10:00][ 3139: 3139][info ] Krisp SDK initialized
+[2025-Jan-05 16:51:29.005 +10:00][12076:12076][info ] Logging initialized
+[2025-Jan-05 16:51:29.005 +10:00][12076:12076][info ] Initializing krisp SDK...
+[2025-Jan-05 16:51:29.005 +10:00][12076:12076][info ] DoKrispInitialize
+[2025-Jan-05 16:51:29.332 +10:00][12076:12076][info ] LoadDynamicKrisp
+[2025-Jan-05 16:51:29.332 +10:00][12076:12076][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Jan-05 16:51:29.332 +10:00][12076:12076][info ] Initializing Krisp SDK in PID 12076, addr 0x7032831906f0
+[2025-Jan-05 16:51:29.503 +10:00][12076:12076][info ] Initialized Krisp SDK successfully
+[2025-Jan-05 16:51:29.503 +10:00][12076:12076][info ] Krisp SDK initialized
+[2025-Jan-06 19:44:01.045 +10:00][ 6259: 6259][info ] Logging initialized
+[2025-Jan-06 19:44:01.045 +10:00][ 6259: 6259][info ] Initializing krisp SDK...
+[2025-Jan-06 19:44:01.045 +10:00][ 6259: 6259][info ] DoKrispInitialize
+[2025-Jan-06 19:44:01.367 +10:00][ 6259: 6259][info ] LoadDynamicKrisp
+[2025-Jan-06 19:44:01.367 +10:00][ 6259: 6259][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Jan-06 19:44:01.367 +10:00][ 6259: 6259][info ] Initializing Krisp SDK in PID 6259, addr 0x73a25ed906f0
+[2025-Jan-06 19:44:01.540 +10:00][ 6259: 6259][info ] Initialized Krisp SDK successfully
+[2025-Jan-06 19:44:01.540 +10:00][ 6259: 6259][info ] Krisp SDK initialized

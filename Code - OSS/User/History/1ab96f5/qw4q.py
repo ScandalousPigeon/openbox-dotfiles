@@ -1,0 +1,17 @@
+import os
+import shutil
+
+def delete_directory_contents(directory):
+    if not os.path.exists(directory):
+        raise FileNotFoundError("directory does not exist")
+
+    for item in os.listdir(directory):
+        item_path = os.path.join(directory, item)
+        if os.path.isdir(item_path):
+            shutil.rmtree(item_path)
+        else:
+            os.remove(item_path)
+
+def copy_and_move_contents(source, destination):
+    delete_directory_contents(destination)
+    

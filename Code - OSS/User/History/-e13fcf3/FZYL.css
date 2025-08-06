@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Sorts Mill Goudy", serif;
+  background-color: #b62319;
+}
+
+img {
+  display: block;
+  object-fit: contain;
+}
+
+.header {
+  background-color: #b62319;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  gap: 800px;
+}
+
+.links {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  font-size: 28px;
+}
+
+.welcome {
+  display: flex;
+  padding: 20px;
+  margin-top: 90px;
+  margin-bottom: 90px;
+  margin-left: 300px;
+  margin-right: 300px;
+  background-color: #b62319;
+  gap: 32px;
+}
+
+#lefthalf {
+  display: flex;
+  flex-direction: column;
+  max-width: 50%;
+}
+
+#lefthalf button {
+  background-color: #ffc62f;          
+  color: #900;                     
+  border: 2px solid #900;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  font-family: "Times New Roman", serif;
+  border-radius: 3px;
+  cursor: pointer;
+  width: 25%;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+#righthalf {
+  display: flex;
+  max-width: 100%;
+  height: auto;
+}
+
+#righthalf img {
+  height: auto;
+  width: 100%;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+.information {
+  display: flex;
+  justify-content: center;
+  height: 600px;
+  margin-top: 90px;
+  margin-bottom: 90px;
+  margin-left: 300px;
+  margin-right: 300px;
+  background-color: #ffc62f;
+}

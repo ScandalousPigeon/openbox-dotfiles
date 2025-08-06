@@ -1,0 +1,24 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Your branch is up to date with 'origin/main'.
+#
+# Changes to be committed:
+#	modified:   src/chess/board.py
+#	modified:   src/chess/pieces/bishop.py
+#	modified:   src/chess/pieces/king.py
+#	modified:   src/chess/pieces/knight.py
+#	new file:   test/test_bishop.py
+#	new file:   test/test_board.py
+#	modified:   test/test_king.py
+#	new file:   test/test_knight.py
+#	new file:   test/test_pawn.py
+#	new file:   test/test_queen.py
+#	new file:   test/test_rook.py
+#
+
+Added new skeleton test_files for each piece and the board.
+
+Superficial tests for Bishop class implemented.

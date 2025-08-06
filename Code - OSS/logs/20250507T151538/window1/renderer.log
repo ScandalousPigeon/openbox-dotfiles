@@ -1,0 +1,29 @@
+2025-05-07 15:15:39.358 [info] Started local extension host with pid 247044.
+2025-05-07 15:15:39.547 [error] Error scanning extensions at /$HOME/.vscode-oss/extensions/undefined_publisher.wallbash-0.0.1: Unable to resolve nonexistent file '/$HOME/.vscode-oss/extensions/undefined_publisher.wallbash-0.0.1'
+2025-05-07 15:15:39.547 [error] Extension 'ms-python.debugpy CANNOT USE these API proposals 'portsAttributes, debugVisualization, contribViewsWelcome'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-05-07 15:15:39.548 [error] Extension 'ms-python.python CANNOT USE these API proposals 'contribEditorContentMenu, quickPickSortByLabel, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, codeActionAI, notebookReplDocument, notebookVariableProvider'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-05-07 15:15:39.565 [error] [ms-python.python]: editor/content is a proposed menu identifier. It requires 'package.json#enabledApiProposals: ["contribEditorContentMenu"]' and is only available when running out of dev or with the following command line switch: --enable-proposed-api ms-python.python
+2025-05-07 15:15:41.774 [error] Error while getting the latest version for the extension adeycoder.adey-coder-dark. Cannot read properties of undefined (reading 'replace')
+2025-05-07 15:15:41.775 [error] Error while getting the latest version for the extension ms-python.debugpy. Cannot read properties of undefined (reading 'replace')
+2025-05-07 15:15:41.775 [error] Error while getting the latest version for the extension ms-python.python. Cannot read properties of undefined (reading 'replace')
+2025-05-07 15:15:41.776 [error] Error while getting the latest version for the extension ms-vscode.live-server. Cannot read properties of undefined (reading 'replace')
+2025-05-07 15:15:42.012 [info] [perf] Render performance baseline is 25ms
+2025-05-07 15:15:52.351 [info] Started local extension host with pid 247579.
+2025-05-07 15:15:52.747 [error] Error scanning extensions at /$HOME/.vscode-oss/extensions/undefined_publisher.wallbash-0.0.1: Unable to resolve nonexistent file '/$HOME/.vscode-oss/extensions/undefined_publisher.wallbash-0.0.1'
+2025-05-07 15:15:52.747 [error] Extension 'ms-python.debugpy CANNOT USE these API proposals 'portsAttributes, debugVisualization, contribViewsWelcome'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-05-07 15:15:52.748 [error] Extension 'ms-python.python CANNOT USE these API proposals 'contribEditorContentMenu, quickPickSortByLabel, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, codeActionAI, notebookReplDocument, notebookVariableProvider'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-05-07 15:15:52.797 [error] [ms-python.python]: editor/content is a proposed menu identifier. It requires 'package.json#enabledApiProposals: ["contribEditorContentMenu"]' and is only available when running out of dev or with the following command line switch: --enable-proposed-api ms-python.python
+2025-05-07 15:15:54.402 [error] An unknown error occurred. Please consult the log for more details.
+2025-05-07 15:15:54.779 [error] Error while getting the latest version for the extension adeycoder.adey-coder-dark. Cannot read properties of undefined (reading 'replace')
+2025-05-07 15:15:54.779 [error] Error while getting the latest version for the extension ms-python.debugpy. Cannot read properties of undefined (reading 'replace')
+2025-05-07 15:15:54.780 [error] Error while getting the latest version for the extension ms-python.python. Cannot read properties of undefined (reading 'replace')
+2025-05-07 15:15:54.780 [error] Error while getting the latest version for the extension ms-vscode.live-server. Cannot read properties of undefined (reading 'replace')
+2025-05-07 15:15:54.937 [info] [perf] Render performance baseline is 15ms
+2025-05-07 15:33:55.007 [error] UnboundLocalError: cannot access local variable 'start_index' where it is not associated with a value: Error: UnboundLocalError: cannot access local variable 'start_index' where it is not associated with a value
+	at ae (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1965471)
+	at oe (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1963431)
+	at Immediate.<anonymous> (/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/out/client/extension.js:2:1959725)
+	at process.processImmediate (node:internal/timers:483:21)
+2025-05-07 16:21:32.165 [error] lock() request could not be registered.: InvalidStateError: lock() request could not be registered.
+2025-05-07 16:21:55.607 [warning] Settings pattern "issueReporter.*" doesn't match any settings
+2025-05-07 16:22:09.249 [warning] Settings pattern "issueReporter.*" doesn't match any settings

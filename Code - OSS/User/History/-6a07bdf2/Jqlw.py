@@ -1,0 +1,35 @@
+import unittest
+
+from textnode import TextNode
+
+
+class TestTextNode(unittest.TestCase):
+
+    def setUp(self):
+        node1 = TextNode("This is a text node", "bold")
+        node2 = TextNode("This is a text node", "bold")
+        node3 = TextNode("Testing...", "italics", "https://google.com")
+        node4 = TextNode("Testing...", "italics", "https://google.com")
+        node5 = TextNode("Hello world", "underline", "https://fakewebsite.org")
+
+    def test_eq(self):
+        """Tests if the __eq__ method is working as intended"""
+        self.assertEqual(node1, node2)
+
+    def test_eq_with_url(self):
+        """Tests __eq__ if url arg is not defaulted to None"""
+        self.assertEqual(node3, node4)
+    
+    def test_repr(self):
+        """Tests if the __repr__ method is working as intended"""
+        expected_repr = "TextNode(Hello world, underline, https://fakewebsite.org)"
+        result = node5.__repr__()
+        self.assertEqual(result, expected_repr)
+    
+    def test_default_url(self):
+        """Tests if the url is defaulted correctly on initialization"""
+        self.assertIsNone(self.node1.url)
+
+
+if __name__ == "__main__":
+    unittest.main()

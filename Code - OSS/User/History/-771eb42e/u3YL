@@ -1,0 +1,21 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Your branch is up to date with 'origin/main'.
+#
+# Changes to be committed:
+#	new file:   content/index.md
+#	modified:   main.sh
+#	modified:   src/directory_manipulation.py
+#	modified:   src/functions.py
+#	modified:   src/htmlnode.py
+#	modified:   src/main.py
+#	modified:   src/test_functions.py
+#	modified:   src/textnode.py
+#	new file:   static/index.html
+#	new file:   template.html
+#
+
+Added a lot of stuff, currently in a working state that will produce a functioning webpage

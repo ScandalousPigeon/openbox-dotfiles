@@ -1,0 +1,37 @@
+def main():
+
+    with open("books/frankenstein.txt") as f:
+        file_contents = f.read()
+
+    def word_count(string):
+        count = 0
+        for word in string.split():
+            count += 1
+        return count
+
+    def character_occurrences(string):
+        final_dict = {}
+        for char in string.lower():
+            if char not in final_dict.keys():
+                final_dict[char] = 1
+            else:
+                final_dict[char] += 1
+        return final_dict
+    
+    def report():
+        print(f"--- Here is the report of books/frankenstein.txt ---")
+        print(f"{word_count(file_contents)} words found in the document")
+        raw_report = character_occurrences(file_contents)
+        raw_report = raw_report.sort()
+        for ch in raw_report.keys():
+            print(f"The '{ch}' character was found {raw_report[ch]} times")
+    
+    report()
+
+
+
+
+
+
+if __name__ == "__main__":
+    main()

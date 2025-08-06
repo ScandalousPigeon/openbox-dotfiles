@@ -1,0 +1,6 @@
+2025/01/30-21:14:45.039 c161 Creating DB /home/suspiciouspigeon/.config/google-chrome/Default/WebStorage/63/IndexedDB/indexeddb.leveldb since it was missing.
+2025/01/30-21:14:45.041 c161 Reusing MANIFEST /home/suspiciouspigeon/.config/google-chrome/Default/WebStorage/63/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/01/30-21:15:02.586 c160 Level-0 table #5: started
+2025/01/30-21:15:02.588 c160 Level-0 table #5: 8572 bytes OK
+2025/01/30-21:15:02.590 c160 Delete type=0 #3
+2025/01/30-21:15:02.591 c160 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

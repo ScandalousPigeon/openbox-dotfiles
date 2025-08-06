@@ -1,0 +1,4 @@
+2025-05-14 15:15:08.459 [info] update#setState disabled
+2025-05-14 15:15:08.459 [info] update#ctor - updates are disabled as there is no update URL
+2025-05-14 15:15:20.343 [info] Extension host with pid 103503 exited with code: 0, signal: unknown.
+2025-05-14 16:52:37.072 [info] Extension host with pid 103991 exited with code: 0, signal: unknown.

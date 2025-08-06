@@ -1,0 +1,13 @@
+[General Options]
+ColorIndex=0
+FPSIndex=2
+Geometry=753,804
+Mode=followmouse
+RotationIndex=0
+SelRect=150,156,377,368
+ShowMouse=2
+StaysOnTop=true
+ZoomIndex=4
+
+[MainWindow]
+ToolBarsMovable=Disabled

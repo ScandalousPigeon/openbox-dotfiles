@@ -1,0 +1,11 @@
+2025-05-13 14:34:33.022 [info] Started local extension host with pid 444000.
+2025-05-13 14:34:33.524 [error] Error scanning extensions at /$HOME/.vscode-oss/extensions/undefined_publisher.wallbash-0.0.1: Unable to resolve nonexistent file '/$HOME/.vscode-oss/extensions/undefined_publisher.wallbash-0.0.1'
+2025-05-13 14:34:33.526 [error] Extension 'ms-python.debugpy CANNOT USE these API proposals 'portsAttributes, debugVisualization, contribViewsWelcome'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-05-13 14:34:33.527 [error] Extension 'ms-python.python CANNOT USE these API proposals 'contribEditorContentMenu, quickPickSortByLabel, testObserver, quickPickItemTooltip, terminalDataWriteEvent, terminalExecuteCommandEvent, codeActionAI, notebookReplDocument, notebookVariableProvider'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2025-05-13 14:34:33.586 [error] [ms-python.python]: editor/content is a proposed menu identifier. It requires 'package.json#enabledApiProposals: ["contribEditorContentMenu"]' and is only available when running out of dev or with the following command line switch: --enable-proposed-api ms-python.python
+2025-05-13 14:34:35.145 [error] An unknown error occurred. Please consult the log for more details.
+2025-05-13 14:34:35.473 [error] Error while getting the latest version for the extension adeycoder.adey-coder-dark. Cannot read properties of undefined (reading 'replace')
+2025-05-13 14:34:35.473 [error] Error while getting the latest version for the extension ms-python.debugpy. Cannot read properties of undefined (reading 'replace')
+2025-05-13 14:34:35.474 [error] Error while getting the latest version for the extension ms-python.python. Cannot read properties of undefined (reading 'replace')
+2025-05-13 14:34:35.475 [error] Error while getting the latest version for the extension ms-vscode.live-server. Cannot read properties of undefined (reading 'replace')
+2025-05-13 14:34:35.663 [info] [perf] Render performance baseline is 30ms

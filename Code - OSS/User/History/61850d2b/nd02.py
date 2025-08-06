@@ -1,0 +1,11 @@
+from window import *
+
+def main():
+    window = Window(800, 600)
+    
+    dead_cells = Cell(0, 0, 5, 5, window)
+    cell.draw()
+    window.wait_for_close()
+
+if __name__ == "__main__":
+    main()

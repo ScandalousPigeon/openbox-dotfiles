@@ -1,0 +1,58 @@
+2025-05-13 15:13:33.578 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "71"
+
+2025-05-13 15:17:00.136 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 166 textDocument/codeAction CodeActionParams(text_document=TextDocumentIdentifier(uri='file:///home/suspiciouspigeon/workspace/github.com/ScandalousPigeon/clownfish/src/chess/pieces/knight.py'), range=5:23-5:23, context=CodeActionContext(diagnostics=[], only=None, trigger_kind=<CodeActionTriggerKind.Automatic: 2>), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+                                ~~~~~~~^^^^^^^^
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/jedi_language_server/server.py", line 605, in code_action
+    extract_variable_refactoring = jedi_script.extract_variable(
+        new_name=extract_var, **jedi_lines_extract
+    )
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/jedi/api/helpers.py", line 487, in wrapper
+    return func(self, line, column, *args, **kwargs)
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/jedi/api/__init__.py", line 628, in extract_variable
+    return extract_variable(
+        self._inference_state, self.path, self._module_node,
+        new_name, (line, column), until_pos
+    )
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 19, in extract_variable
+    nodes = _find_nodes(module_node, pos, until_pos)
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 87, in _find_nodes
+    nodes = _remove_unwanted_expression_nodes(parent_node, pos, until_pos)
+  File "/home/suspiciouspigeon/.vscode-oss/extensions/ms-python.python-2025.4.0-universal/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 196, in _remove_unwanted_expression_nodes
+    nodes = nodes[start_index:end_index + 1]
+                              ^^^^^^^^^
+UnboundLocalError: cannot access local variable 'end_index' where it is not associated with a value
+
+2025-05-13 15:17:00.139 [info] [Error - 15:17:00] Request textDocument/codeAction failed.
+2025-05-13 15:17:00.139 [info]   Message: UnboundLocalError: cannot access local variable 'end_index' where it is not associated with a value
+  Code: -32603 
+[object Object]
+2025-05-13 15:21:35.277 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "376"
+
+2025-05-13 15:28:59.664 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "467"
+
+2025-05-13 15:29:08.046 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "477"
+
+2025-05-13 15:29:08.354 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "480"
+
+2025-05-13 15:29:11.502 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "497"
+
+2025-05-13 15:29:44.812 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "567"
+
+2025-05-13 15:34:11.939 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "651"
+
+2025-05-13 15:34:31.605 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "693"
+
+2025-05-13 15:35:09.902 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "757"
+
+2025-05-13 15:36:37.201 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "824"
+
+2025-05-13 15:40:07.620 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "979"
+
+2025-05-13 15:41:52.556 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1027"
+

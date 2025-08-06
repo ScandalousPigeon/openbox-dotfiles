@@ -1,0 +1,32 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Your branch is up to date with 'origin/main'.
+#
+# Changes to be committed:
+#	new file:   images/Facebook_Logo_Primary.png
+#	new file:   images/Instagram_Glyph_Gradient.png
+#	new file:   images/chesscom.png
+#	new file:   images/chesscom.png~
+#	new file:   images/favicon/android-chrome-192x192.png
+#	new file:   images/favicon/android-chrome-512x512.png
+#	new file:   images/favicon/apple-touch-icon.png
+#	new file:   images/favicon/favicon-16x16.png
+#	new file:   images/favicon/favicon-32x32.png
+#	new file:   images/favicon/favicon.ico
+#	new file:   images/favicon/site.webmanifest
+#	modified:   images/homepage-background.jpg
+#	new file:   images/homepage-background.jpg~
+#	new file:   images/logo-no-text.png
+#	new file:   images/logo-no-text.png~
+#	new file:   images/uq-chess-club-text.png
+#	new file:   images/uq-chess-club-text.png~
+#	modified:   index.html
+#	modified:   styles.css
+#
+
+Made a few changes.
+
+Added favicon, added social media links, changed topbar layout.

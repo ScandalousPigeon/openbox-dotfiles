@@ -1,0 +1,20 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Your branch is up to date with 'origin/main'.
+#
+# Changes to be committed:
+#	modified:   .gitignore
+#	modified:   src/chess/board.py
+#	modified:   src/chess/pieces/piece.py
+#	modified:   src/main.py
+#
+# Changes not staged for commit:
+#	modified:   src/__pycache__/main.cpython-313.pyc
+#	modified:   src/chess/__pycache__/board.cpython-313.pyc
+#	modified:   src/chess/pieces/__pycache__/piece.cpython-313.pyc
+#	modified:   src/chess/pieces/__pycache__/rook.cpython-313.pyc
+#
+Updated .gitignore and made sure everything works before continuing

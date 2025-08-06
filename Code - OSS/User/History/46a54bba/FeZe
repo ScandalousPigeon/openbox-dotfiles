@@ -1,0 +1,20 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Your branch is up to date with 'origin/main'.
+#
+# Changes to be committed:
+#	deleted:    images/gaming.jpg
+#	new file:   images/homepage-background.jpg
+#	new file:   images/logo.png
+#	new file:   images/logo.png~
+#	renamed:    images/napoleon.png -> images/old-logo.png
+#	modified:   index.html
+#	modified:   styles.css
+#
+
+Made a few minor changes.
+
+Deleted unwanted photos, changed topbar layout, changed to new logo, merged events pages.

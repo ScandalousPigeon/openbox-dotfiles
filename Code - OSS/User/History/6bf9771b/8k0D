@@ -1,0 +1,14 @@
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Your branch is behind 'origin/main' by 1 commit, and can be fast-forwarded.
+#   (use "git pull" to update your local branch)
+#
+# Changes to be committed:
+#	modified:   src/chess/board.py
+#	modified:   src/chess/pieces/piece.py
+#	modified:   test/test_board.py
+#
+Implemented __eq__ methods for Piece and Board.

@@ -1,0 +1,47 @@
+{
+   "checksum": "0d2814063098689ec3739a5e5d2e0bba",
+   "roots": {
+      "bookmark_bar": {
+         "children": [  ],
+         "date_added": "13377757241199838",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Bookmarks bar",
+         "type": "folder"
+      },
+      "other": {
+         "children": [ {
+            "date_added": "13377767335265709",
+            "date_last_used": "0",
+            "guid": "3a22baea-aa7a-4ce6-bb4c-b0078f244d59",
+            "id": "5",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "The CSS Cascade",
+            "type": "url",
+            "url": "https://2019.wattenberger.com/blog/css-cascade"
+         } ],
+         "date_added": "13377757241199840",
+         "date_last_used": "0",
+         "date_modified": "13377767335265709",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other bookmarks",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13377757241199842",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile bookmarks",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

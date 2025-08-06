@@ -1,0 +1,14 @@
+"""
+Write a Python program that repeatedly reads lines from standard input
+until an EOFError is raised, and then outputs those lines in reverse order
+(a user can indicate end of input by typing ctrl-D).
+"""
+def reverse_lines():
+    print("Please enter some lines. Press ctrl + D to end.")
+    input_lines = []
+    try:
+        ask = input("> ")
+        input_lines.append(ask)
+    except EOFError:
+        print("Exiting loop.")
+        break

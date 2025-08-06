@@ -1,0 +1,27 @@
+2024/12/12-16:28:15.996 2a6f Creating DB /home/suspiciouspigeon/.config/google-chrome/Default/WebStorage/29/IndexedDB/indexeddb.leveldb since it was missing.
+2024/12/12-16:28:15.998 2a6f Reusing MANIFEST /home/suspiciouspigeon/.config/google-chrome/Default/WebStorage/29/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2024/12/12-16:28:16.115 2a70 Level-0 table #5: started
+2024/12/12-16:28:16.116 2a70 Level-0 table #5: 2717 bytes OK
+2024/12/12-16:28:16.117 2a70 Delete type=0 #3
+2024/12/12-16:28:16.117 2a70 Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)
+2024/12/12-16:28:19.024 2a7a Level-0 table #7: started
+2024/12/12-16:28:19.025 2a7a Level-0 table #7: 15132 bytes OK
+2024/12/12-16:28:19.026 2a7a Delete type=0 #4
+2024/12/12-16:28:19.027 2a70 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)
+2024/12/12-16:28:19.034 2a70 Level-0 table #9: started
+2024/12/12-16:28:19.035 2a70 Level-0 table #9: 1806 bytes OK
+2024/12/12-16:28:19.036 2a70 Delete type=0 #6
+2024/12/12-16:28:19.036 2a70 Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at '\x00\x06\x00\x00\xc8\x11\x00L\x00o\x00g\x00s\x00R\x00e\x00q\x00u\x00e\x00s\x00t\x00s\x00S\x00t\x00o\x00r\x00e' @ 469 : 1
+2024/12/12-16:28:19.036 2a70 Compacting 1@0 + 1@1 files
+2024/12/12-16:28:19.037 2a70 Generated table #10@0: 156 keys, 2148 bytes
+2024/12/12-16:28:19.037 2a70 Compacted 1@0 + 1@1 files => 2148 bytes
+2024/12/12-16:28:19.038 2a70 compacted to: files[ 0 1 1 0 0 0 0 ]
+2024/12/12-16:28:19.038 2a70 Delete type=2 #9
+2024/12/12-16:28:19.038 2a6e Manual compaction at level-0 from '\x00\x06\x00\x00\xc8\x11\x00L\x00o\x00g\x00s\x00R\x00e\x00q\x00u\x00e\x00s\x00t\x00s\x00S\x00t\x00o\x00r\x00e' @ 469 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)
+2024/12/12-16:28:19.038 2a6e Manual compaction at level-1 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at '\x00\x06\x00\x00\xc8\x11\x00L\x00o\x00g\x00s\x00R\x00e\x00q\x00u\x00e\x00s\x00t\x00s\x00S\x00t\x00o\x00r\x00e' @ 469 : 1
+2024/12/12-16:28:19.038 2a6e Compacting 1@1 + 1@2 files
+2024/12/12-16:28:19.039 2a6e Generated table #11@1: 59 keys, 1352 bytes
+2024/12/12-16:28:19.039 2a6e Compacted 1@1 + 1@2 files => 1352 bytes
+2024/12/12-16:28:19.040 2a6e compacted to: files[ 0 0 1 0 0 0 0 ]
+2024/12/12-16:28:19.040 2a6e Delete type=2 #10
+2024/12/12-16:28:19.041 2a6e Manual compaction at level-1 from '\x00\x06\x00\x00\xc8\x11\x00L\x00o\x00g\x00s\x00R\x00e\x00q\x00u\x00e\x00s\x00t\x00s\x00S\x00t\x00o\x00r\x00e' @ 469 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)
